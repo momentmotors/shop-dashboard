@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T22:33:22.746805Z",
+  "updated_at": "2026-11-30T22:47:42.092671Z",
   "team_id": "9011243300",
   "projects": [
     {
@@ -488,7 +488,7 @@
         "matched_lists": [
           "Nolan 70 Challenger"
         ],
-        "open_tasks": 25
+        "open_tasks": 26
       },
       "assignees": [
         {
@@ -577,6 +577,13 @@
               "status": "Open",
               "list": "Nolan 70 Challenger",
               "url": "https://app.clickup.com/t/868g3nhe1"
+            },
+            {
+              "id": "1gacn4pru7w",
+              "name": "Swap clutch",
+              "status": "Open",
+              "list": "Nolan 70 Challenger",
+              "url": "https://app.clickup.com/t/1gacn4pru7w"
             }
           ]
         },
@@ -747,5 +754,5 @@
       "assignees": []
     }
   ],
-  "generated_at": "2026-11-30T22:32:03Z"
+  "generated_at": "2026-11-30T22:47:14Z"
 }
