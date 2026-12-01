@@ -10,13 +10,13 @@
   "comparisons": {
     "vs_last_month": {
       "label": "vs Last Month",
-      "value": 77.0,
-      "delta": -77.0
+      "value": 77.5,
+      "delta": -77.5
     },
     "vs_last_quarter": {
       "label": "vs Last Quarter Avg",
-      "value": 76.5,
-      "delta": -76.5
+      "value": 76.6,
+      "delta": -76.6
     },
     "vs_last_week": {
       "label": "vs Last Week",
@@ -109,13 +109,13 @@
     },
     {
       "month": "2026-11",
-      "productivity_pct": 77.0,
-      "billable_hours": 869.5,
-      "total_hours": 1138.5,
-      "pto_hours": 10.0
+      "productivity_pct": 77.5,
+      "billable_hours": 928.2,
+      "total_hours": 1215.0,
+      "pto_hours": 18.0
     }
   ],
   "current_month_weeks": [],
   "current_month_days": [],
-  "generated_at": "2026-12-01T05:51:12Z"
+  "generated_at": "2026-12-01T06:05:17Z"
 }
