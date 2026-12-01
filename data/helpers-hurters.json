@@ -3,7 +3,7 @@
     {
       "project": "Hopkins 65 Silver Cloud",
       "total_hours": 8.0,
-      "pct_of_total": 32.0,
+      "pct_of_total": 23.2,
       "tasks": [
         {
           "task": "Terminate all HV cables",
@@ -18,7 +18,7 @@
     {
       "project": "Warke 61 Eldorado",
       "total_hours": 7.0,
-      "pct_of_total": 28.0,
+      "pct_of_total": 20.3,
       "tasks": [
         {
           "task": "Install VC harness",
@@ -32,39 +32,98 @@
     },
     {
       "project": "ICON Philbrick 41838",
-      "total_hours": 5.0,
-      "pct_of_total": 20.0,
+      "total_hours": 6.2,
+      "pct_of_total": 18.1,
       "tasks": [
+        {
+          "task": "Build and install brake lines",
+          "hours": 2.0
+        },
         {
           "task": "Manufacture Core - PRND Assembly",
           "hours": 2.0
         },
         {
-          "task": "Build and install brake lines",
-          "hours": 2.0
+          "task": "Manufacture Product - CCS Junction Box",
+          "hours": 1.2
         },
         {
           "task": "Install Power Brake Assembly",
           "hours": 1.0
         }
       ]
+    },
+    {
+      "project": "Kohler E24",
+      "total_hours": 2.5,
+      "pct_of_total": 7.2,
+      "tasks": [
+        {
+          "task": "Address BMS issue",
+          "hours": 2.5
+        }
+      ]
+    },
+    {
+      "project": "ICON EV4 42031",
+      "total_hours": 1.2,
+      "pct_of_total": 3.6,
+      "tasks": [
+        {
+          "task": "Manufacture Product - CCS Junction Box",
+          "hours": 1.2
+        }
+      ]
+    },
+    {
+      "project": "ICON EV3 42030",
+      "total_hours": 1.2,
+      "pct_of_total": 3.6,
+      "tasks": [
+        {
+          "task": "Manufacture Product - CCS Junction Box",
+          "hours": 1.2
+        }
+      ]
+    },
+    {
+      "project": "ICON Britton 41846",
+      "total_hours": 1.2,
+      "pct_of_total": 3.6,
+      "tasks": [
+        {
+          "task": "Manufacture Product - CCS Junction Box",
+          "hours": 1.2
+        }
+      ]
+    },
+    {
+      "project": "Emr Speedster",
+      "total_hours": 0.5,
+      "pct_of_total": 1.4,
+      "tasks": [
+        {
+          "task": "Install LED bulbs",
+          "hours": 0.5
+        }
+      ]
     }
   ],
   "shop_work": {
-    "total_hours": 5.0,
-    "pct_of_total": 20.0,
-    "avg_per_person_per_day": 0.62,
+    "total_hours": 6.5,
+    "pct_of_total": 18.8,
+    "avg_per_person_per_day": 0.81,
     "flagged": false,
     "tech_count": 8,
     "working_days": 1,
     "breakdown": [
       {
         "label": "Shop Meetings",
-        "hours": 1.5
+        "hours": 2.5
       },
       {
         "label": "EOD Time Entry/Cleanup",
-        "hours": 1.5
+        "hours": 2.0
       },
       {
         "label": "Personal Meetings",
@@ -83,10 +142,10 @@
     "min_hours": 1.0
   },
   "totals": {
-    "billable_hours": 20.0,
-    "non_billable_hours": 5.0,
+    "billable_hours": 28.0,
+    "non_billable_hours": 6.5,
     "pto_hours": 0.0,
-    "total_hours": 25.0
+    "total_hours": 34.5
   },
-  "generated_at": "2026-12-01T20:48:47Z"
+  "generated_at": "2026-12-01T21:03:14Z"
 }
