@@ -1,13 +1,68 @@
 {
-  "helpers": [],
+  "helpers": [
+    {
+      "project": "Hopkins 65 Silver Cloud",
+      "total_hours": 8.0,
+      "pct_of_total": 42.7,
+      "tasks": [
+        {
+          "task": "Terminate all HV cables",
+          "hours": 7.0
+        },
+        {
+          "task": "Terminate all cooling lines",
+          "hours": 1.0
+        }
+      ]
+    },
+    {
+      "project": "ICON Philbrick 41838",
+      "total_hours": 5.0,
+      "pct_of_total": 26.7,
+      "tasks": [
+        {
+          "task": "Manufacture Core - PRND Assembly",
+          "hours": 2.0
+        },
+        {
+          "task": "Build and install brake lines",
+          "hours": 2.0
+        },
+        {
+          "task": "Install Power Brake Assembly",
+          "hours": 1.0
+        }
+      ]
+    },
+    {
+      "project": "Warke 61 Eldorado",
+      "total_hours": 3.2,
+      "pct_of_total": 17.3,
+      "tasks": [
+        {
+          "task": "Manufacture Product - VC Harness",
+          "hours": 3.2
+        }
+      ]
+    }
+  ],
   "shop_work": {
-    "total_hours": 0.0,
-    "pct_of_total": 0,
-    "avg_per_person_per_day": 0.0,
+    "total_hours": 2.5,
+    "pct_of_total": 13.3,
+    "avg_per_person_per_day": 0.31,
     "flagged": false,
     "tech_count": 8,
     "working_days": 1,
-    "breakdown": []
+    "breakdown": [
+      {
+        "label": "Shop Meetings",
+        "hours": 1.5
+      },
+      {
+        "label": "EOD Time Entry/Cleanup",
+        "hours": 1.0
+      }
+    ]
   },
   "project_hurters": [],
   "hurters_below_floor": {
@@ -16,10 +71,10 @@
     "min_hours": 1.0
   },
   "totals": {
-    "billable_hours": 0.0,
-    "non_billable_hours": 0.0,
+    "billable_hours": 16.2,
+    "non_billable_hours": 2.5,
     "pto_hours": 0.0,
-    "total_hours": 0.0
+    "total_hours": 18.8
   },
-  "generated_at": "2026-12-01T19:03:06Z"
+  "generated_at": "2026-12-01T19:20:42Z"
 }
