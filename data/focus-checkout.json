@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T23:03:18.632660Z",
+  "updated_at": "2026-12-01T23:20:48.073054Z",
   "team_id": "9011243300",
   "projects": [
     {
@@ -539,13 +539,6 @@
               "url": "https://app.clickup.com/t/868krmv4p"
             },
             {
-              "id": "868g3nhe1",
-              "name": "Set preliminary alignment",
-              "status": "Open",
-              "list": "Nolan 70 Challenger",
-              "url": "https://app.clickup.com/t/868g3nhe1"
-            },
-            {
               "id": "1gacn4pru7w",
               "name": "Swap clutch",
               "status": "Open",
@@ -721,5 +714,5 @@
       "assignees": []
     }
   ],
-  "generated_at": "2026-12-01T23:02:55Z"
+  "generated_at": "2026-12-01T23:20:23Z"
 }
