@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T15:23:29.064199Z",
+  "updated_at": "2026-12-01T15:37:48.520632Z",
   "team_id": "9011243300",
   "projects": [
     {
@@ -155,28 +155,9 @@
         "matched_lists": [
           "Barton 59 Impala"
         ],
-        "open_tasks": 5
+        "open_tasks": 3
       },
       "assignees": [
-        {
-          "name": "Noah Sharif",
-          "tasks": [
-            {
-              "id": "868muq68d",
-              "name": "Address Brakes PDI findings",
-              "status": "Open",
-              "list": "Barton 59 Impala",
-              "url": "https://app.clickup.com/t/868muq68d"
-            },
-            {
-              "id": "1gacn4pq1jt",
-              "name": "Relocate dash box",
-              "status": "Open",
-              "list": "Barton 59 Impala",
-              "url": "https://app.clickup.com/t/1gacn4pq1jt"
-            }
-          ]
-        },
         {
           "name": "Ryan Laurel",
           "tasks": [
@@ -266,7 +247,7 @@
         "matched_lists": [
           "LB 82 911"
         ],
-        "open_tasks": 26
+        "open_tasks": 24
       },
       "assignees": [
         {
@@ -285,13 +266,6 @@
               "status": "Open",
               "list": "LB 82 911",
               "url": "https://app.clickup.com/t/868j7kkze"
-            },
-            {
-              "id": "868mrke3g",
-              "name": "Install new wiper arms",
-              "status": "Open",
-              "list": "LB 82 911",
-              "url": "https://app.clickup.com/t/868mrke3g"
             },
             {
               "id": "868man6bk",
@@ -313,13 +287,6 @@
               "status": "Open",
               "list": "LB 82 911",
               "url": "https://app.clickup.com/t/868mnygkc"
-            },
-            {
-              "id": "868mt2rtd",
-              "name": "Plug hole in smugglers box",
-              "status": "Open",
-              "list": "LB 82 911",
-              "url": "https://app.clickup.com/t/868mt2rtd"
             },
             {
               "id": "1gacn4pq2f6",
@@ -754,5 +721,5 @@
       "assignees": []
     }
   ],
-  "generated_at": "2026-12-01T15:23:07Z"
+  "generated_at": "2026-12-01T15:37:24Z"
 }
