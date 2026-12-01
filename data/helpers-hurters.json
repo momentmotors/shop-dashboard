@@ -3,7 +3,7 @@
     {
       "project": "Hopkins 65 Silver Cloud",
       "total_hours": 8.0,
-      "pct_of_total": 42.7,
+      "pct_of_total": 32.0,
       "tasks": [
         {
           "task": "Terminate all HV cables",
@@ -16,9 +16,24 @@
       ]
     },
     {
+      "project": "Warke 61 Eldorado",
+      "total_hours": 7.0,
+      "pct_of_total": 28.0,
+      "tasks": [
+        {
+          "task": "Install VC harness",
+          "hours": 3.8
+        },
+        {
+          "task": "Manufacture Product - VC Harness",
+          "hours": 3.2
+        }
+      ]
+    },
+    {
       "project": "ICON Philbrick 41838",
       "total_hours": 5.0,
-      "pct_of_total": 26.7,
+      "pct_of_total": 20.0,
       "tasks": [
         {
           "task": "Manufacture Core - PRND Assembly",
@@ -33,23 +48,12 @@
           "hours": 1.0
         }
       ]
-    },
-    {
-      "project": "Warke 61 Eldorado",
-      "total_hours": 3.2,
-      "pct_of_total": 17.3,
-      "tasks": [
-        {
-          "task": "Manufacture Product - VC Harness",
-          "hours": 3.2
-        }
-      ]
     }
   ],
   "shop_work": {
-    "total_hours": 2.5,
-    "pct_of_total": 13.3,
-    "avg_per_person_per_day": 0.31,
+    "total_hours": 5.0,
+    "pct_of_total": 20.0,
+    "avg_per_person_per_day": 0.62,
     "flagged": false,
     "tech_count": 8,
     "working_days": 1,
@@ -60,6 +64,14 @@
       },
       {
         "label": "EOD Time Entry/Cleanup",
+        "hours": 1.5
+      },
+      {
+        "label": "Personal Meetings",
+        "hours": 1.0
+      },
+      {
+        "label": "Organization",
         "hours": 1.0
       }
     ]
@@ -71,10 +83,10 @@
     "min_hours": 1.0
   },
   "totals": {
-    "billable_hours": 16.2,
-    "non_billable_hours": 2.5,
+    "billable_hours": 20.0,
+    "non_billable_hours": 5.0,
     "pto_hours": 0.0,
-    "total_hours": 18.8
+    "total_hours": 25.0
   },
-  "generated_at": "2026-12-01T20:03:17Z"
+  "generated_at": "2026-12-01T20:24:19Z"
 }
