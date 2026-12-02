@@ -3,7 +3,7 @@
     {
       "project": "Hopkins 65 Silver Cloud",
       "total_hours": 8.0,
-      "pct_of_total": 23.2,
+      "pct_of_total": 16.2,
       "tasks": [
         {
           "task": "Terminate all HV cables",
@@ -18,7 +18,7 @@
     {
       "project": "Warke 61 Eldorado",
       "total_hours": 7.0,
-      "pct_of_total": 20.3,
+      "pct_of_total": 14.1,
       "tasks": [
         {
           "task": "Install VC harness",
@@ -31,16 +31,35 @@
       ]
     },
     {
-      "project": "ICON Philbrick 41838",
-      "total_hours": 6.2,
-      "pct_of_total": 18.1,
+      "project": "LB 82 911",
+      "total_hours": 6.5,
+      "pct_of_total": 13.1,
       "tasks": [
         {
-          "task": "Manufacture Core - PRND Assembly",
+          "task": "Address dash panel fitment issue",
+          "hours": 4.5
+        },
+        {
+          "task": "Reinstall interior",
+          "hours": 1.0
+        },
+        {
+          "task": "Install GUI",
+          "hours": 1.0
+        }
+      ]
+    },
+    {
+      "project": "ICON Philbrick 41838",
+      "total_hours": 6.2,
+      "pct_of_total": 12.6,
+      "tasks": [
+        {
+          "task": "Build and install brake lines",
           "hours": 2.0
         },
         {
-          "task": "Build and install brake lines",
+          "task": "Manufacture Core - PRND Assembly",
           "hours": 2.0
         },
         {
@@ -54,9 +73,28 @@
       ]
     },
     {
+      "project": "Emr Speedster",
+      "total_hours": 6.0,
+      "pct_of_total": 12.1,
+      "tasks": [
+        {
+          "task": "Delete turn signal auto cancel",
+          "hours": 4.0
+        },
+        {
+          "task": "Add seat belt buckle supports",
+          "hours": 1.5
+        },
+        {
+          "task": "Install LED bulbs",
+          "hours": 0.5
+        }
+      ]
+    },
+    {
       "project": "Kohler E24",
       "total_hours": 2.5,
-      "pct_of_total": 7.2,
+      "pct_of_total": 5.1,
       "tasks": [
         {
           "task": "Address BMS issue",
@@ -67,7 +105,7 @@
     {
       "project": "ICON EV4 42031",
       "total_hours": 1.2,
-      "pct_of_total": 3.6,
+      "pct_of_total": 2.5,
       "tasks": [
         {
           "task": "Manufacture Product - CCS Junction Box",
@@ -78,7 +116,7 @@
     {
       "project": "ICON EV3 42030",
       "total_hours": 1.2,
-      "pct_of_total": 3.6,
+      "pct_of_total": 2.5,
       "tasks": [
         {
           "task": "Manufacture Product - CCS Junction Box",
@@ -89,49 +127,42 @@
     {
       "project": "ICON Britton 41846",
       "total_hours": 1.2,
-      "pct_of_total": 3.6,
+      "pct_of_total": 2.5,
       "tasks": [
         {
           "task": "Manufacture Product - CCS Junction Box",
           "hours": 1.2
         }
       ]
-    },
-    {
-      "project": "Emr Speedster",
-      "total_hours": 0.5,
-      "pct_of_total": 1.4,
-      "tasks": [
-        {
-          "task": "Install LED bulbs",
-          "hours": 0.5
-        }
-      ]
     }
   ],
   "shop_work": {
-    "total_hours": 6.5,
-    "pct_of_total": 18.8,
-    "avg_per_person_per_day": 0.41,
+    "total_hours": 9.5,
+    "pct_of_total": 19.2,
+    "avg_per_person_per_day": 0.59,
     "flagged": false,
     "tech_count": 8,
     "working_days": 2,
     "breakdown": [
       {
-        "label": "Shop Meetings",
-        "hours": 2.5
+        "label": "EOD Time Entry/Cleanup",
+        "hours": 3.0
       },
       {
-        "label": "EOD Time Entry/Cleanup",
-        "hours": 2.0
+        "label": "Shop Meetings",
+        "hours": 3.0
       },
       {
         "label": "Personal Meetings",
-        "hours": 1.0
+        "hours": 2.2
       },
       {
         "label": "Organization",
         "hours": 1.0
+      },
+      {
+        "label": "Other",
+        "hours": 0.2
       }
     ]
   },
@@ -142,10 +173,10 @@
     "min_hours": 1.0
   },
   "totals": {
-    "billable_hours": 28.0,
-    "non_billable_hours": 6.5,
+    "billable_hours": 40.0,
+    "non_billable_hours": 9.5,
     "pto_hours": 0.0,
-    "total_hours": 34.5
+    "total_hours": 49.5
   },
-  "generated_at": "2026-12-02T00:06:45Z"
+  "generated_at": "2026-12-02T00:48:24Z"
 }
