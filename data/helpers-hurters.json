@@ -1,9 +1,28 @@
 {
   "helpers": [
     {
+      "project": "Krafcik 02 Caterham",
+      "total_hours": 13.8,
+      "pct_of_total": 11.6,
+      "tasks": [
+        {
+          "task": "Run main HV cables",
+          "hours": 9.2
+        },
+        {
+          "task": "Install charge port assembly",
+          "hours": 2.5
+        },
+        {
+          "task": "Research interior options",
+          "hours": 2.0
+        }
+      ]
+    },
+    {
       "project": "Warke 61 Eldorado",
       "total_hours": 11.2,
-      "pct_of_total": 11.4,
+      "pct_of_total": 9.5,
       "tasks": [
         {
           "task": "Install VC harness",
@@ -24,9 +43,32 @@
       ]
     },
     {
+      "project": "LB 82 911",
+      "total_hours": 10.0,
+      "pct_of_total": 8.4,
+      "tasks": [
+        {
+          "task": "Address dash panel fitment issue",
+          "hours": 4.5
+        },
+        {
+          "task": "Modify and install seats",
+          "hours": 3.0
+        },
+        {
+          "task": "Reinstall interior",
+          "hours": 1.5
+        },
+        {
+          "task": "Install GUI",
+          "hours": 1.0
+        }
+      ]
+    },
+    {
       "project": "Thacker 46 Woody",
       "total_hours": 9.8,
-      "pct_of_total": 9.8,
+      "pct_of_total": 8.2,
       "tasks": [
         {
           "task": "Terminate all HV cables",
@@ -39,39 +81,20 @@
       ]
     },
     {
-      "project": "Krafcik 02 Caterham",
-      "total_hours": 9.0,
-      "pct_of_total": 9.1,
-      "tasks": [
-        {
-          "task": "Run main HV cables",
-          "hours": 4.5
-        },
-        {
-          "task": "Install charge port assembly",
-          "hours": 2.5
-        },
-        {
-          "task": "Research interior options",
-          "hours": 2.0
-        }
-      ]
-    },
-    {
       "project": "ICON Philbrick 41838",
       "total_hours": 8.2,
-      "pct_of_total": 8.3,
+      "pct_of_total": 6.9,
       "tasks": [
         {
           "task": "Manufacture Product - CCS Junction Box",
           "hours": 2.2
         },
         {
-          "task": "Manufacture Core - PRND Assembly",
+          "task": "Build and install brake lines",
           "hours": 2.0
         },
         {
-          "task": "Build and install brake lines",
+          "task": "Manufacture Core - PRND Assembly",
           "hours": 2.0
         },
         {
@@ -87,7 +110,7 @@
     {
       "project": "Hopkins 65 Silver Cloud",
       "total_hours": 8.0,
-      "pct_of_total": 8.1,
+      "pct_of_total": 6.7,
       "tasks": [
         {
           "task": "Terminate all HV cables",
@@ -102,7 +125,7 @@
     {
       "project": "Miner 95 911",
       "total_hours": 8.0,
-      "pct_of_total": 8.1,
+      "pct_of_total": 6.7,
       "tasks": [
         {
           "task": "Address drivetrain issue",
@@ -113,7 +136,7 @@
     {
       "project": "Emr Speedster",
       "total_hours": 6.5,
-      "pct_of_total": 6.6,
+      "pct_of_total": 5.5,
       "tasks": [
         {
           "task": "Delete turn signal auto cancel",
@@ -130,28 +153,9 @@
       ]
     },
     {
-      "project": "LB 82 911",
-      "total_hours": 6.5,
-      "pct_of_total": 6.6,
-      "tasks": [
-        {
-          "task": "Address dash panel fitment issue",
-          "hours": 4.5
-        },
-        {
-          "task": "Reinstall interior",
-          "hours": 1.0
-        },
-        {
-          "task": "Install GUI",
-          "hours": 1.0
-        }
-      ]
-    },
-    {
       "project": "Kohler E24",
       "total_hours": 5.0,
-      "pct_of_total": 5.1,
+      "pct_of_total": 4.2,
       "tasks": [
         {
           "task": "Address BMS issue",
@@ -160,32 +164,40 @@
       ]
     },
     {
-      "project": "Jaffe 86 190E",
-      "total_hours": 2.5,
-      "pct_of_total": 2.5,
+      "project": "Nolan 70 Challenger",
+      "total_hours": 4.8,
+      "pct_of_total": 4.0,
       "tasks": [
         {
-          "task": "Mount dryer",
-          "hours": 2.5
+          "task": "Set preliminary alignment",
+          "hours": 3.5
+        },
+        {
+          "task": "Checkout vehicle",
+          "hours": 0.8
+        },
+        {
+          "task": "Swap clutch",
+          "hours": 0.5
         }
       ]
     }
   ],
   "shop_work": {
-    "total_hours": 20.0,
-    "pct_of_total": 20.2,
-    "avg_per_person_per_day": 0.83,
+    "total_hours": 22.8,
+    "pct_of_total": 19.1,
+    "avg_per_person_per_day": 0.95,
     "flagged": false,
     "tech_count": 8,
     "working_days": 3,
     "breakdown": [
       {
-        "label": "Shop Meetings",
-        "hours": 6.5
+        "label": "EOD Time Entry/Cleanup",
+        "hours": 7.8
       },
       {
-        "label": "EOD Time Entry/Cleanup",
-        "hours": 5.5
+        "label": "Shop Meetings",
+        "hours": 7.0
       },
       {
         "label": "Personal Meetings",
@@ -208,10 +220,10 @@
     "min_hours": 1.0
   },
   "totals": {
-    "billable_hours": 79.0,
-    "non_billable_hours": 20.0,
+    "billable_hours": 96.2,
+    "non_billable_hours": 22.8,
     "pto_hours": 0.0,
-    "total_hours": 99.0
+    "total_hours": 119.0
   },
-  "generated_at": "2026-12-03T05:25:05Z"
+  "generated_at": "2026-12-03T05:39:39Z"
 }
