@@ -40,12 +40,12 @@
           "is_weekend": false,
           "events": [
             {
-              "summary": "Brandon B Half Day",
+              "summary": "Dave W Out",
               "type": "pto",
               "all_day": true
             },
             {
-              "summary": "Dave W Out",
+              "summary": "Brandon B Half Day",
               "type": "pto",
               "all_day": true
             }
@@ -242,7 +242,12 @@
           "is_weekend": false,
           "events": [
             {
-              "summary": "Billy A Out",
+              "summary": "Dave W Out",
+              "type": "pto",
+              "all_day": true
+            },
+            {
+              "summary": "Devin D Out",
               "type": "pto",
               "all_day": true
             },
@@ -252,17 +257,12 @@
               "all_day": true
             },
             {
+              "summary": "Billy A Out",
+              "type": "pto",
+              "all_day": true
+            },
+            {
               "summary": "Ryan L Out",
-              "type": "pto",
-              "all_day": true
-            },
-            {
-              "summary": "Dave W Out",
-              "type": "pto",
-              "all_day": true
-            },
-            {
-              "summary": "Devin D Out",
               "type": "pto",
               "all_day": true
             }
@@ -298,5 +298,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-03T20:22:11Z"
+  "generated_at": "2026-12-03T20:36:21Z"
 }
