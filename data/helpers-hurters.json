@@ -174,10 +174,10 @@
   "shop_work": {
     "total_hours": 20.0,
     "pct_of_total": 20.2,
-    "avg_per_person_per_day": 1.25,
-    "flagged": true,
+    "avg_per_person_per_day": 0.83,
+    "flagged": false,
     "tech_count": 8,
-    "working_days": 2,
+    "working_days": 3,
     "breakdown": [
       {
         "label": "Shop Meetings",
@@ -213,5 +213,5 @@
     "pto_hours": 0.0,
     "total_hours": 99.0
   },
-  "generated_at": "2026-12-02T23:47:54Z"
+  "generated_at": "2026-12-03T00:08:41Z"
 }
