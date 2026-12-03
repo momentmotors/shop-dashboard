@@ -123,17 +123,6 @@
       ]
     },
     {
-      "project": "Miner 95 911",
-      "total_hours": 8.0,
-      "pct_of_total": 6.7,
-      "tasks": [
-        {
-          "task": "Address drivetrain issue",
-          "hours": 8.0
-        }
-      ]
-    },
-    {
       "project": "Emr Speedster",
       "total_hours": 6.5,
       "pct_of_total": 5.5,
@@ -181,6 +170,17 @@
           "hours": 0.5
         }
       ]
+    },
+    {
+      "project": "Lee 68 Mustang",
+      "total_hours": 4.0,
+      "pct_of_total": 3.4,
+      "tasks": [
+        {
+          "task": "Install under-hood sound generator",
+          "hours": 4.0
+        }
+      ]
     }
   ],
   "shop_work": {
@@ -213,17 +213,29 @@
       }
     ]
   },
-  "project_hurters": [],
+  "project_hurters": [
+    {
+      "project": "Miner 95 911",
+      "total_hours": 8.0,
+      "pct_of_total": 6.7,
+      "tasks": [
+        {
+          "task": "Address drivetrain issue",
+          "hours": 8.0
+        }
+      ]
+    }
+  ],
   "hurters_below_floor": {
     "count": 0,
     "hours": 0.0,
     "min_hours": 1.0
   },
   "totals": {
-    "billable_hours": 96.2,
-    "non_billable_hours": 22.8,
+    "billable_hours": 88.2,
+    "non_billable_hours": 30.8,
     "pto_hours": 0.0,
     "total_hours": 119.0
   },
-  "generated_at": "2026-12-03T23:03:20Z"
+  "generated_at": "2026-12-03T23:21:43Z"
 }

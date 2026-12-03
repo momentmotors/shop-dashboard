@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T23:03:40.530894Z",
+  "updated_at": "2026-12-03T23:22:04.686162Z",
   "team_id": "9011243300",
   "projects": [
     {
@@ -455,7 +455,7 @@
         "matched_lists": [
           "Nolan 70 Challenger"
         ],
-        "open_tasks": 26
+        "open_tasks": 27
       },
       "assignees": [
         {
@@ -567,6 +567,25 @@
           ]
         },
         {
+          "name": "Brandon Beaman",
+          "tasks": [
+            {
+              "id": "1gacn4pt81f",
+              "name": "Calibrate HVAC system",
+              "status": "Open",
+              "list": "Nolan 70 Challenger",
+              "url": "https://app.clickup.com/t/1gacn4pt81f"
+            },
+            {
+              "id": "868me7h90",
+              "name": "Checkout vehicle",
+              "status": "Open",
+              "list": "Nolan 70 Challenger",
+              "url": "https://app.clickup.com/t/868me7h90"
+            }
+          ]
+        },
+        {
           "name": "Marshall Carter",
           "tasks": [
             {
@@ -594,18 +613,6 @@
               "status": "Open",
               "list": "Nolan 70 Challenger",
               "url": "https://app.clickup.com/t/868j86tw6"
-            }
-          ]
-        },
-        {
-          "name": "Brandon Beaman",
-          "tasks": [
-            {
-              "id": "868me7h90",
-              "name": "Checkout vehicle",
-              "status": "Open",
-              "list": "Nolan 70 Challenger",
-              "url": "https://app.clickup.com/t/868me7h90"
             }
           ]
         }
@@ -714,5 +721,5 @@
       "assignees": []
     }
   ],
-  "generated_at": "2026-12-03T23:03:20Z"
+  "generated_at": "2026-12-03T23:21:43Z"
 }
