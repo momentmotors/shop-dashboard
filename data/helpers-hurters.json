@@ -1,9 +1,32 @@
 {
   "helpers": [
     {
+      "project": "LB 82 911",
+      "total_hours": 16.2,
+      "pct_of_total": 9.0,
+      "tasks": [
+        {
+          "task": "Reinstall interior",
+          "hours": 6.0
+        },
+        {
+          "task": "Modify and install seats",
+          "hours": 4.8
+        },
+        {
+          "task": "Address dash panel fitment issue",
+          "hours": 4.5
+        },
+        {
+          "task": "Install GUI",
+          "hours": 1.0
+        }
+      ]
+    },
+    {
       "project": "Krafcik 02 Caterham",
       "total_hours": 13.8,
-      "pct_of_total": 11.6,
+      "pct_of_total": 7.6,
       "tasks": [
         {
           "task": "Run main HV cables",
@@ -20,9 +43,47 @@
       ]
     },
     {
+      "project": "Thacker 46 Woody",
+      "total_hours": 13.2,
+      "pct_of_total": 7.4,
+      "tasks": [
+        {
+          "task": "Terminate all HV cables",
+          "hours": 6.2
+        },
+        {
+          "task": "Run main cooling lines",
+          "hours": 3.5
+        },
+        {
+          "task": "Terminate all cooling lines",
+          "hours": 3.5
+        }
+      ]
+    },
+    {
+      "project": "Hopkins 65 Silver Cloud",
+      "total_hours": 13.0,
+      "pct_of_total": 7.2,
+      "tasks": [
+        {
+          "task": "Terminate all HV cables",
+          "hours": 9.0
+        },
+        {
+          "task": "Plumb and install heater system",
+          "hours": 3.0
+        },
+        {
+          "task": "Terminate all cooling lines",
+          "hours": 1.0
+        }
+      ]
+    },
+    {
       "project": "Warke 61 Eldorado",
       "total_hours": 11.2,
-      "pct_of_total": 9.5,
+      "pct_of_total": 6.2,
       "tasks": [
         {
           "task": "Install VC harness",
@@ -33,68 +94,64 @@
           "hours": 3.2
         },
         {
-          "task": "Final install components",
-          "hours": 1.5
-        },
-        {
           "task": "Add VC harness mounting provisions",
           "hours": 1.5
-        }
-      ]
-    },
-    {
-      "project": "LB 82 911",
-      "total_hours": 10.0,
-      "pct_of_total": 8.4,
-      "tasks": [
-        {
-          "task": "Address dash panel fitment issue",
-          "hours": 4.5
         },
         {
-          "task": "Modify and install seats",
-          "hours": 3.0
-        },
-        {
-          "task": "Reinstall interior",
+          "task": "Final install components",
           "hours": 1.5
-        },
-        {
-          "task": "Install GUI",
-          "hours": 1.0
         }
       ]
     },
     {
-      "project": "Thacker 46 Woody",
-      "total_hours": 9.8,
-      "pct_of_total": 8.2,
+      "project": "Lee 68 Mustang",
+      "total_hours": 10.0,
+      "pct_of_total": 5.6,
       "tasks": [
         {
-          "task": "Terminate all HV cables",
-          "hours": 6.2
+          "task": "Install under-hood sound generator",
+          "hours": 10.0
+        }
+      ]
+    },
+    {
+      "project": "Jaffe 86 190E",
+      "total_hours": 9.5,
+      "pct_of_total": 5.3,
+      "tasks": [
+        {
+          "task": "Install front brake assembly",
+          "hours": 3.5
         },
         {
-          "task": "Run main cooling lines",
-          "hours": 3.5
+          "task": "Mount dryer",
+          "hours": 2.5
+        },
+        {
+          "task": "Install rear brake assembly",
+          "hours": 2.5
+        },
+        {
+          "task": "Install washer reservoir",
+          "hours": 1.0
         }
       ]
     },
     {
       "project": "ICON Philbrick 41838",
       "total_hours": 8.2,
-      "pct_of_total": 6.9,
+      "pct_of_total": 4.6,
       "tasks": [
         {
           "task": "Manufacture Product - CCS Junction Box",
           "hours": 2.2
         },
         {
-          "task": "Build and install brake lines",
+          "task": "Manufacture Core - PRND Assembly",
           "hours": 2.0
         },
         {
-          "task": "Manufacture Core - PRND Assembly",
+          "task": "Build and install brake lines",
           "hours": 2.0
         },
         {
@@ -108,24 +165,32 @@
       ]
     },
     {
-      "project": "Hopkins 65 Silver Cloud",
-      "total_hours": 8.0,
-      "pct_of_total": 6.7,
+      "project": "Nolan 70 Challenger",
+      "total_hours": 7.8,
+      "pct_of_total": 4.3,
       "tasks": [
         {
-          "task": "Terminate all HV cables",
-          "hours": 7.0
+          "task": "Set preliminary alignment",
+          "hours": 3.5
         },
         {
-          "task": "Terminate all cooling lines",
-          "hours": 1.0
+          "task": "Checkout vehicle",
+          "hours": 3.2
+        },
+        {
+          "task": "Swap clutch",
+          "hours": 0.5
+        },
+        {
+          "task": "Aid in drivetrain noise troublshoot",
+          "hours": 0.5
         }
       ]
     },
     {
       "project": "Emr Speedster",
       "total_hours": 6.5,
-      "pct_of_total": 5.5,
+      "pct_of_total": 3.6,
       "tasks": [
         {
           "task": "Delete turn signal auto cancel",
@@ -140,68 +205,27 @@
           "hours": 0.5
         }
       ]
-    },
-    {
-      "project": "Kohler E24",
-      "total_hours": 5.0,
-      "pct_of_total": 4.2,
-      "tasks": [
-        {
-          "task": "Address BMS issue",
-          "hours": 5.0
-        }
-      ]
-    },
-    {
-      "project": "Nolan 70 Challenger",
-      "total_hours": 4.8,
-      "pct_of_total": 4.0,
-      "tasks": [
-        {
-          "task": "Set preliminary alignment",
-          "hours": 3.5
-        },
-        {
-          "task": "Checkout vehicle",
-          "hours": 0.8
-        },
-        {
-          "task": "Swap clutch",
-          "hours": 0.5
-        }
-      ]
-    },
-    {
-      "project": "Lee 68 Mustang",
-      "total_hours": 4.0,
-      "pct_of_total": 3.4,
-      "tasks": [
-        {
-          "task": "Install under-hood sound generator",
-          "hours": 4.0
-        }
-      ]
     }
   ],
   "shop_work": {
-    "total_hours": 22.8,
-    "pct_of_total": 19.1,
-    "avg_per_person_per_day": 0.71,
-    "flagged": false,
+    "total_hours": 36.2,
+    "pct_of_total": 20.1,
+    "avg_per_person_per_day": 1.13,
+    "flagged": true,
     "tech_count": 8,
     "working_days": 4,
     "breakdown": [
       {
         "label": "EOD Time Entry/Cleanup",
-        "hours": 7.8
-      },
-      {
-        "label": "Shop Meetings",
-        "hours": 7.0
+        "hours": 11.8
       },
       {
         "label": "Personal Meetings",
-        "hours": 5.2
+        "hours": 11.0
+      },
+      {
+        "label": "Shop Meetings",
+        "hours": 10.8
       },
       {
         "label": "Organization",
@@ -217,7 +241,7 @@
     {
       "project": "Miner 95 911",
       "total_hours": 8.0,
-      "pct_of_total": 6.7,
+      "pct_of_total": 4.4,
       "tasks": [
         {
           "task": "Address drivetrain issue",
@@ -232,10 +256,10 @@
     "min_hours": 1.0
   },
   "totals": {
-    "billable_hours": 88.2,
-    "non_billable_hours": 30.8,
+    "billable_hours": 135.8,
+    "non_billable_hours": 44.2,
     "pto_hours": 0.0,
-    "total_hours": 119.0
+    "total_hours": 180.0
   },
-  "generated_at": "2026-12-04T05:46:54Z"
+  "generated_at": "2026-12-04T06:04:01Z"
 }
