@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:02:32.247841Z",
+  "updated_at": "2026-12-04T19:17:01.699257Z",
   "team_id": "9011243300",
   "projects": [
     {
@@ -155,22 +155,9 @@
         "matched_lists": [
           "Barton 59 Impala"
         ],
-        "open_tasks": 3
+        "open_tasks": 2
       },
-      "assignees": [
-        {
-          "name": "Ryan Laurel",
-          "tasks": [
-            {
-              "id": "868jxmw03",
-              "name": "Exterior refresh",
-              "status": "Open",
-              "list": "Barton 59 Impala",
-              "url": "https://app.clickup.com/t/868jxmw03"
-            }
-          ]
-        }
-      ]
+      "assignees": []
     },
     {
       "owner": "Kelly",
@@ -742,5 +729,5 @@
       "assignees": []
     }
   ],
-  "generated_at": "2026-12-04T19:02:10Z"
+  "generated_at": "2026-12-04T19:16:34Z"
 }
