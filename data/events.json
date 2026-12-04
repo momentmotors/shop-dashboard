@@ -242,11 +242,6 @@
           "is_weekend": false,
           "events": [
             {
-              "summary": "Devin D Out",
-              "type": "pto",
-              "all_day": true
-            },
-            {
               "summary": "Billy A Out",
               "type": "pto",
               "all_day": true
@@ -263,6 +258,11 @@
             },
             {
               "summary": "Noah S Out",
+              "type": "pto",
+              "all_day": true
+            },
+            {
+              "summary": "Devin D Out",
               "type": "pto",
               "all_day": true
             }
@@ -298,5 +298,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-04T10:02:36Z"
+  "generated_at": "2026-12-04T10:17:48Z"
 }
