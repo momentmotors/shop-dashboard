@@ -320,12 +320,12 @@
   "project_hurters": [
     {
       "project": "Miner 95 911",
-      "total_hours": 8.0,
-      "pct_of_total": 3.7,
+      "total_hours": 11.0,
+      "pct_of_total": 5.0,
       "tasks": [
         {
           "task": "Address drivetrain issue",
-          "hours": 8.0
+          "hours": 11.0
         }
       ]
     }
@@ -336,10 +336,10 @@
     "min_hours": 1.0
   },
   "totals": {
-    "billable_hours": 173.2,
-    "non_billable_hours": 44.8,
+    "billable_hours": 170.2,
+    "non_billable_hours": 47.8,
     "pto_hours": 8.0,
     "total_hours": 218.0
   },
-  "generated_at": "2026-12-05T18:46:40Z"
+  "generated_at": "2026-12-05T19:01:59Z"
 }
