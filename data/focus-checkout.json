@@ -1,23 +1,13 @@
 {
-  "updated_at": "2026-12-05T12:04:20.889687Z",
+  "updated_at": "2026-12-05T12:22:56.934158Z",
   "team_id": "9011243300",
   "projects": [
     {
       "owner": "Avalos",
-      "vehicle": {
-        "owner": "Avalos",
-        "year": 1972,
-        "color": "Orange",
-        "make": "Chevrolet",
-        "model": "Blazer",
-        "status": "Shipped",
-        "checkout": 1.1,
-        "sub_metrics": [],
-        "system": "AEM"
-      },
+      "vehicle": null,
       "clickup_match": {
         "found": false,
-        "error": "no_match"
+        "error": "no_vehicle"
       },
       "assignees": []
     },
@@ -729,5 +719,5 @@
       "assignees": []
     }
   ],
-  "generated_at": "2026-12-05T12:04:00Z"
+  "generated_at": "2026-12-05T12:21:37Z"
 }
