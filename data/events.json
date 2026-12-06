@@ -242,17 +242,17 @@
           "is_weekend": false,
           "events": [
             {
+              "summary": "Ryan L Out",
+              "type": "pto",
+              "all_day": true
+            },
+            {
               "summary": "Noah S Out",
               "type": "pto",
               "all_day": true
             },
             {
-              "summary": "Billy A Out",
-              "type": "pto",
-              "all_day": true
-            },
-            {
-              "summary": "Ryan L Out",
+              "summary": "Dave W Out",
               "type": "pto",
               "all_day": true
             },
@@ -262,7 +262,7 @@
               "all_day": true
             },
             {
-              "summary": "Dave W Out",
+              "summary": "Billy A Out",
               "type": "pto",
               "all_day": true
             }
@@ -298,5 +298,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-06T11:16:58Z"
+  "generated_at": "2026-12-06T11:31:34Z"
 }
