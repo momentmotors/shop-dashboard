@@ -165,10 +165,6 @@
           "hours": 0.5
         },
         {
-          "task": "Address hood actuator fitment",
-          "hours": 0.5
-        },
-        {
           "task": "Install Evap assembly",
           "hours": 0.5
         },
@@ -198,6 +194,10 @@
         },
         {
           "task": "Install throttle pedal",
+          "hours": 0.5
+        },
+        {
+          "task": "Address hood actuator fitment",
           "hours": 0.5
         },
         {
@@ -269,11 +269,11 @@
           "hours": 2.2
         },
         {
-          "task": "Build and install brake lines",
+          "task": "Manufacture Core - PRND Assembly",
           "hours": 2.0
         },
         {
-          "task": "Manufacture Core - PRND Assembly",
+          "task": "Build and install brake lines",
           "hours": 2.0
         },
         {
@@ -341,5 +341,5 @@
     "pto_hours": 8.0,
     "total_hours": 218.0
   },
-  "generated_at": "2026-12-06T05:31:52Z"
+  "generated_at": "2026-12-06T05:46:41Z"
 }
