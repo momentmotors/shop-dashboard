@@ -242,6 +242,11 @@
           "is_weekend": false,
           "events": [
             {
+              "summary": "Dave W Out",
+              "type": "pto",
+              "all_day": true
+            },
+            {
               "summary": "Noah S Out",
               "type": "pto",
               "all_day": true
@@ -253,11 +258,6 @@
             },
             {
               "summary": "Ryan L Out",
-              "type": "pto",
-              "all_day": true
-            },
-            {
-              "summary": "Dave W Out",
               "type": "pto",
               "all_day": true
             },
@@ -298,5 +298,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-06T13:31:43Z"
+  "generated_at": "2026-12-06T13:46:32Z"
 }
