@@ -25,8 +25,8 @@
     },
     {
       "project": "Thacker 46 Woody",
-      "total_hours": 17.8,
-      "pct_of_total": 8.1,
+      "total_hours": 18.2,
+      "pct_of_total": 8.4,
       "tasks": [
         {
           "task": "Terminate all cooling lines",
@@ -39,6 +39,10 @@
         {
           "task": "Run main cooling lines",
           "hours": 4.2
+        },
+        {
+          "task": "Manufacture Core - Component Mounting Plates",
+          "hours": 0.5
         },
         {
           "task": "Run main HV cables",
@@ -74,6 +78,33 @@
       ]
     },
     {
+      "project": "Warke 61 Eldorado",
+      "total_hours": 15.5,
+      "pct_of_total": 7.1,
+      "tasks": [
+        {
+          "task": "Install VC harness",
+          "hours": 5.0
+        },
+        {
+          "task": "Manufacture Product - VC Harness",
+          "hours": 3.2
+        },
+        {
+          "task": "Wire and install gauges",
+          "hours": 3.2
+        },
+        {
+          "task": "Final install components",
+          "hours": 2.5
+        },
+        {
+          "task": "Add VC harness mounting provisions",
+          "hours": 1.5
+        }
+      ]
+    },
+    {
       "project": "Nolan 70 Challenger",
       "total_hours": 15.5,
       "pct_of_total": 7.1,
@@ -103,43 +134,16 @@
           "hours": 0.8
         },
         {
-          "task": "Set ride height",
+          "task": "Aid in drivetrain noise troublshoot",
           "hours": 0.5
         },
         {
-          "task": "Aid in drivetrain noise troublshoot",
+          "task": "Set ride height",
           "hours": 0.5
         },
         {
           "task": "Modify and install center console",
           "hours": 0.5
-        }
-      ]
-    },
-    {
-      "project": "Warke 61 Eldorado",
-      "total_hours": 15.5,
-      "pct_of_total": 7.1,
-      "tasks": [
-        {
-          "task": "Install VC harness",
-          "hours": 5.0
-        },
-        {
-          "task": "Manufacture Product - VC Harness",
-          "hours": 3.2
-        },
-        {
-          "task": "Wire and install gauges",
-          "hours": 3.2
-        },
-        {
-          "task": "Final install components",
-          "hours": 2.5
-        },
-        {
-          "task": "Add VC harness mounting provisions",
-          "hours": 1.5
         }
       ]
     },
@@ -161,7 +165,7 @@
           "hours": 1.0
         },
         {
-          "task": "Terminate all cooling lines",
+          "task": "Install charger assembly",
           "hours": 0.5
         },
         {
@@ -177,19 +181,7 @@
           "hours": 0.5
         },
         {
-          "task": "Install front box",
-          "hours": 0.5
-        },
-        {
           "task": "Address hood actuator fitment",
-          "hours": 0.5
-        },
-        {
-          "task": "Assess EPAS install",
-          "hours": 0.5
-        },
-        {
-          "task": "Install charger assembly",
           "hours": 0.5
         },
         {
@@ -201,6 +193,18 @@
           "hours": 0.5
         },
         {
+          "task": "Terminate all cooling lines",
+          "hours": 0.5
+        },
+        {
+          "task": "Install front box",
+          "hours": 0.5
+        },
+        {
+          "task": "Assess EPAS install",
+          "hours": 0.5
+        },
+        {
           "task": "Run main HV cables",
           "hours": 0.5
         }
@@ -209,7 +213,7 @@
     {
       "project": "Hopkins 65 Silver Cloud",
       "total_hours": 13.0,
-      "pct_of_total": 6.0,
+      "pct_of_total": 5.9,
       "tasks": [
         {
           "task": "Terminate all HV cables",
@@ -239,7 +243,7 @@
     {
       "project": "Jaffe 86 190E",
       "total_hours": 9.5,
-      "pct_of_total": 4.4,
+      "pct_of_total": 4.3,
       "tasks": [
         {
           "task": "Install front brake assembly",
@@ -269,11 +273,11 @@
           "hours": 2.2
         },
         {
-          "task": "Build and install brake lines",
+          "task": "Manufacture Core - PRND Assembly",
           "hours": 2.0
         },
         {
-          "task": "Manufacture Core - PRND Assembly",
+          "task": "Build and install brake lines",
           "hours": 2.0
         },
         {
@@ -289,7 +293,7 @@
   ],
   "shop_work": {
     "total_hours": 36.8,
-    "pct_of_total": 16.9,
+    "pct_of_total": 16.8,
     "avg_per_person_per_day": 0.92,
     "flagged": false,
     "tech_count": 8,
@@ -336,10 +340,10 @@
     "min_hours": 1.0
   },
   "totals": {
-    "billable_hours": 170.2,
+    "billable_hours": 170.8,
     "non_billable_hours": 47.8,
     "pto_hours": 8.0,
-    "total_hours": 218.0
+    "total_hours": 218.5
   },
-  "generated_at": "2026-12-07T05:46:33Z"
+  "generated_at": "2026-12-07T06:06:01Z"
 }
