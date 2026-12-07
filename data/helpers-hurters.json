@@ -103,11 +103,11 @@
           "hours": 0.8
         },
         {
-          "task": "Aid in drivetrain noise troublshoot",
+          "task": "Set ride height",
           "hours": 0.5
         },
         {
-          "task": "Set ride height",
+          "task": "Aid in drivetrain noise troublshoot",
           "hours": 0.5
         },
         {
@@ -161,15 +161,7 @@
           "hours": 1.0
         },
         {
-          "task": "Assess EPAS install",
-          "hours": 0.5
-        },
-        {
-          "task": "Install Evap assembly",
-          "hours": 0.5
-        },
-        {
-          "task": "Make a game plan for Brakes",
+          "task": "Terminate all cooling lines",
           "hours": 0.5
         },
         {
@@ -177,11 +169,23 @@
           "hours": 0.5
         },
         {
-          "task": "Terminate all cooling lines",
+          "task": "Make a game plan for Brakes",
+          "hours": 0.5
+        },
+        {
+          "task": "Install Evap assembly",
           "hours": 0.5
         },
         {
           "task": "Install front box",
+          "hours": 0.5
+        },
+        {
+          "task": "Address hood actuator fitment",
+          "hours": 0.5
+        },
+        {
+          "task": "Assess EPAS install",
           "hours": 0.5
         },
         {
@@ -194,10 +198,6 @@
         },
         {
           "task": "Install throttle pedal",
-          "hours": 0.5
-        },
-        {
-          "task": "Address hood actuator fitment",
           "hours": 0.5
         },
         {
@@ -269,11 +269,11 @@
           "hours": 2.2
         },
         {
-          "task": "Manufacture Core - PRND Assembly",
+          "task": "Build and install brake lines",
           "hours": 2.0
         },
         {
-          "task": "Build and install brake lines",
+          "task": "Manufacture Core - PRND Assembly",
           "hours": 2.0
         },
         {
@@ -290,10 +290,10 @@
   "shop_work": {
     "total_hours": 36.8,
     "pct_of_total": 16.9,
-    "avg_per_person_per_day": 1.15,
-    "flagged": true,
+    "avg_per_person_per_day": 0.92,
+    "flagged": false,
     "tech_count": 8,
-    "working_days": 4,
+    "working_days": 5,
     "breakdown": [
       {
         "label": "EOD Time Entry/Cleanup",
@@ -341,5 +341,5 @@
     "pto_hours": 8.0,
     "total_hours": 218.0
   },
-  "generated_at": "2026-12-06T23:46:50Z"
+  "generated_at": "2026-12-07T00:05:58Z"
 }
