@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T21:32:29.770161Z",
+  "updated_at": "2026-12-07T21:47:21.193390Z",
   "team_id": "9011243300",
   "projects": [
     {
@@ -378,6 +378,13 @@
           "name": "Brandon Beaman",
           "tasks": [
             {
+              "id": "868mtfp8t",
+              "name": "Add secondary sound profile",
+              "status": "Open",
+              "list": "Lee 68 Mustang",
+              "url": "https://app.clickup.com/t/868mtfp8t"
+            },
+            {
               "id": "868mtfmbz",
               "name": "Break in differential",
               "status": "Open",
@@ -390,13 +397,6 @@
               "status": "Open",
               "list": "Lee 68 Mustang",
               "url": "https://app.clickup.com/t/868kvft7k"
-            },
-            {
-              "id": "868mtfp8t",
-              "name": "Install under-hood sound generator",
-              "status": "Open",
-              "list": "Lee 68 Mustang",
-              "url": "https://app.clickup.com/t/868mtfp8t"
             }
           ]
         },
@@ -752,5 +752,5 @@
       "assignees": []
     }
   ],
-  "generated_at": "2026-12-07T21:31:56Z"
+  "generated_at": "2026-12-07T21:46:52Z"
 }
