@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T14:32:33.394300Z",
+  "updated_at": "2026-12-08T14:47:16.299854Z",
   "team_id": "9011243300",
   "projects": [
     {
@@ -217,33 +217,10 @@
         }
       },
       "clickup_match": {
-        "found": true,
-        "matched_lists": [
-          "Kelly 63 Corvette"
-        ],
-        "open_tasks": 2
+        "found": false,
+        "error": "no_match"
       },
-      "assignees": [
-        {
-          "name": "Billy Arrasmith",
-          "tasks": [
-            {
-              "id": "868j27kw5",
-              "name": "Troubleshoot PRND issue",
-              "status": "Open",
-              "list": "Kelly 63 Corvette",
-              "url": "https://app.clickup.com/t/868j27kw5"
-            },
-            {
-              "id": "1gacn4ptja4",
-              "name": "Update CAN Logger",
-              "status": "Open",
-              "list": "Kelly 63 Corvette",
-              "url": "https://app.clickup.com/t/1gacn4ptja4"
-            }
-          ]
-        }
-      ]
+      "assignees": []
     },
     {
       "owner": "LB",
@@ -752,5 +729,5 @@
       "assignees": []
     }
   ],
-  "generated_at": "2026-12-08T14:32:01Z"
+  "generated_at": "2026-12-08T14:46:50Z"
 }
