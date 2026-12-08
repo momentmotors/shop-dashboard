@@ -2,31 +2,31 @@
   "target_pct": 75,
   "current_month": {
     "month": "2026-12",
-    "productivity_pct": 78.1,
-    "billable_hours": 170.8,
-    "total_hours": 226.5,
+    "productivity_pct": 79.7,
+    "billable_hours": 235.5,
+    "total_hours": 303.5,
     "pto_hours": 8.0
   },
   "comparisons": {
     "vs_last_month": {
       "label": "vs Last Month",
       "value": 76.4,
-      "delta": 1.7
+      "delta": 3.3
     },
     "vs_last_quarter": {
       "label": "vs Last Quarter Avg",
       "value": 76.3,
-      "delta": 1.8
+      "delta": 3.4
     },
     "vs_last_week": {
       "label": "vs Last Week",
-      "value": 79.2,
-      "delta": -1.1
+      "value": 80.2,
+      "delta": -0.5
     },
     "vs_target": {
       "label": "vs Target",
       "value": 75,
-      "delta": 3.1
+      "delta": 4.7
     }
   },
   "monthly": [
@@ -109,18 +109,24 @@
     },
     {
       "month": "2026-12",
-      "productivity_pct": 78.1,
-      "billable_hours": 170.8,
-      "total_hours": 226.5,
+      "productivity_pct": 79.7,
+      "billable_hours": 235.5,
+      "total_hours": 303.5,
       "pto_hours": 8.0
     }
   ],
   "current_month_weeks": [
     {
       "week": "2026-W49",
-      "productivity_pct": 78.1,
-      "billable_hours": 170.8,
-      "total_hours": 226.5
+      "productivity_pct": 79.6,
+      "billable_hours": 189.8,
+      "total_hours": 246.5
+    },
+    {
+      "week": "2026-W50",
+      "productivity_pct": 80.3,
+      "billable_hours": 45.8,
+      "total_hours": 57.0
     }
   ],
   "current_month_days": [
@@ -144,10 +150,22 @@
     },
     {
       "date": "2026-12-04",
-      "productivity_pct": 83.8,
-      "billable_hours": 29.8,
-      "total_hours": 43.5
+      "productivity_pct": 84.8,
+      "billable_hours": 37.8,
+      "total_hours": 52.5
+    },
+    {
+      "date": "2026-12-05",
+      "productivity_pct": 100.0,
+      "billable_hours": 11.0,
+      "total_hours": 11.0
+    },
+    {
+      "date": "2026-12-07",
+      "productivity_pct": 80.3,
+      "billable_hours": 45.8,
+      "total_hours": 57.0
     }
   ],
-  "generated_at": "2026-12-08T05:46:55Z"
+  "generated_at": "2026-12-08T06:03:44Z"
 }
