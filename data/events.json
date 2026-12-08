@@ -8,14 +8,14 @@
         {
           "date": "2026-12-07",
           "day_name": "Monday",
-          "is_today": true,
+          "is_today": false,
           "is_weekend": false,
           "events": []
         },
         {
           "date": "2026-12-08",
           "day_name": "Tuesday",
-          "is_today": false,
+          "is_today": true,
           "is_weekend": false,
           "events": []
         },
@@ -175,7 +175,7 @@
           "is_weekend": false,
           "events": [
             {
-              "summary": "Ryan L Out",
+              "summary": "Noah S Out",
               "type": "pto",
               "all_day": true
             },
@@ -185,7 +185,7 @@
               "all_day": true
             },
             {
-              "summary": "Noah S Out",
+              "summary": "Ryan L Out",
               "type": "pto",
               "all_day": true
             },
@@ -327,5 +327,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-07T23:46:50Z"
+  "generated_at": "2026-12-08T00:05:38Z"
 }
