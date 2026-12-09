@@ -310,6 +310,10 @@
           "hours": 1.0
         },
         {
+          "task": "Make a game plan for Brakes",
+          "hours": 0.5
+        },
+        {
           "task": "Install Evap assembly",
           "hours": 0.5
         },
@@ -339,10 +343,6 @@
         },
         {
           "task": "Terminate all cooling lines",
-          "hours": 0.5
-        },
-        {
-          "task": "Make a game plan for Brakes",
           "hours": 0.5
         },
         {
@@ -412,12 +412,31 @@
   "project_hurters": [
     {
       "project": "Miner 95 911",
-      "total_hours": 11.0,
-      "pct_of_total": 3.1,
+      "total_hours": 14.0,
+      "pct_of_total": 3.9,
       "tasks": [
         {
           "task": "Address drivetrain issue",
           "hours": 11.0
+        },
+        {
+          "task": "Address clock issue",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "project": "Kelly 63 Corvette",
+      "total_hours": 13.0,
+      "pct_of_total": 3.6,
+      "tasks": [
+        {
+          "task": "Update CAN Logger",
+          "hours": 6.5
+        },
+        {
+          "task": "Troubleshoot PRND issue",
+          "hours": 6.5
         }
       ]
     },
@@ -439,10 +458,10 @@
     "min_hours": 1.0
   },
   "totals": {
-    "billable_hours": 285.8,
-    "non_billable_hours": 72.8,
+    "billable_hours": 269.8,
+    "non_billable_hours": 88.8,
     "pto_hours": 8.0,
     "total_hours": 358.5
   },
-  "generated_at": "2026-12-09T20:19:37Z"
+  "generated_at": "2026-12-09T20:33:29Z"
 }
