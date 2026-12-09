@@ -53,11 +53,11 @@
           "hours": 1.0
         },
         {
-          "task": "Manufacture Support - HV Cable Tunnel",
+          "task": "Terminate main 12V power cables",
           "hours": 0.5
         },
         {
-          "task": "Terminate main 12V power cables",
+          "task": "Manufacture Support - HV Cable Tunnel",
           "hours": 0.5
         }
       ]
@@ -282,7 +282,7 @@
           "hours": 0.5
         },
         {
-          "task": "Make a game plan for Brakes",
+          "task": "Install Evap assembly",
           "hours": 0.5
         },
         {
@@ -290,7 +290,7 @@
           "hours": 0.5
         },
         {
-          "task": "Install Evap assembly",
+          "task": "Make a game plan for Brakes",
           "hours": 0.5
         },
         {
@@ -346,10 +346,10 @@
   "shop_work": {
     "total_hours": 49.0,
     "pct_of_total": 16.6,
-    "avg_per_person_per_day": 1.02,
-    "flagged": true,
+    "avg_per_person_per_day": 0.88,
+    "flagged": false,
     "tech_count": 8,
-    "working_days": 6,
+    "working_days": 7,
     "breakdown": [
       {
         "label": "EOD Time Entry/Cleanup",
@@ -412,5 +412,5 @@
     "pto_hours": 8.0,
     "total_hours": 295.5
   },
-  "generated_at": "2026-12-08T23:46:09Z"
+  "generated_at": "2026-12-09T00:05:57Z"
 }
