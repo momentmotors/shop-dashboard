@@ -175,11 +175,11 @@
           "hours": 1.0
         },
         {
-          "task": "Terminate charge port wiring",
+          "task": "Terminate all main 12V power cables",
           "hours": 1.0
         },
         {
-          "task": "Terminate all main 12V power cables",
+          "task": "Terminate charge port wiring",
           "hours": 1.0
         }
       ]
@@ -300,11 +300,11 @@
           "hours": 2.0
         },
         {
-          "task": "Build Dakota Digital Gauge Assembly",
+          "task": "Build Power Steering Pump Assembly",
           "hours": 1.5
         },
         {
-          "task": "Build Power Steering Pump Assembly",
+          "task": "Build Dakota Digital Gauge Assembly",
           "hours": 1.5
         },
         {
@@ -320,11 +320,11 @@
           "hours": 1.0
         },
         {
-          "task": "Build Power Brake Assembly",
+          "task": "Manufacture Core - PS Pump Mount",
           "hours": 1.0
         },
         {
-          "task": "Manufacture Core - PS Pump Mount",
+          "task": "Build Power Brake Assembly",
           "hours": 1.0
         }
       ]
@@ -398,11 +398,23 @@
           "hours": 1.0
         },
         {
-          "task": "Make a game plan for Brakes",
+          "task": "Wire and install gauges",
           "hours": 0.5
         },
         {
           "task": "Install Evap assembly",
+          "hours": 0.5
+        },
+        {
+          "task": "Make a game plan for Brakes",
+          "hours": 0.5
+        },
+        {
+          "task": "Terminate all cooling lines",
+          "hours": 0.5
+        },
+        {
+          "task": "Install front box",
           "hours": 0.5
         },
         {
@@ -418,19 +430,7 @@
           "hours": 0.5
         },
         {
-          "task": "Wire and install gauges",
-          "hours": 0.5
-        },
-        {
           "task": "Assess EPAS install",
-          "hours": 0.5
-        },
-        {
-          "task": "Install front box",
-          "hours": 0.5
-        },
-        {
-          "task": "Terminate all cooling lines",
           "hours": 0.5
         },
         {
@@ -550,5 +550,5 @@
     "pto_hours": 8.0,
     "total_hours": 432.5
   },
-  "generated_at": "2026-12-10T21:47:35Z"
+  "generated_at": "2026-12-10T22:02:53Z"
 }
