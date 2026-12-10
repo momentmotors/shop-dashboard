@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T20:32:46.620533Z",
+  "updated_at": "2026-12-10T20:47:30.843697Z",
   "team_id": "9011243300",
   "projects": [
     {
@@ -429,7 +429,7 @@
         "matched_lists": [
           "Nolan 70 Challenger"
         ],
-        "open_tasks": 30
+        "open_tasks": 31
       },
       "assignees": [
         {
@@ -610,6 +610,18 @@
               "url": "https://app.clickup.com/t/868j86tw6"
             }
           ]
+        },
+        {
+          "name": "Jordan Jones",
+          "tasks": [
+            {
+              "id": "868kgtkef",
+              "name": "Scan center console",
+              "status": "Open",
+              "list": "Nolan 70 Challenger",
+              "url": "https://app.clickup.com/t/868kgtkef"
+            }
+          ]
         }
       ]
     },
@@ -716,5 +728,5 @@
       "assignees": []
     }
   ],
-  "generated_at": "2026-12-10T20:32:26Z"
+  "generated_at": "2026-12-10T20:47:01Z"
 }
