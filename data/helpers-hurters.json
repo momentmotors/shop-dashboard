@@ -3,7 +3,7 @@
     {
       "project": "Warke 61 Eldorado",
       "total_hours": 38.2,
-      "pct_of_total": 9.0,
+      "pct_of_total": 8.9,
       "tasks": [
         {
           "task": "Start up vehicle",
@@ -54,7 +54,7 @@
     {
       "project": "Krafcik 02 Caterham",
       "total_hours": 36.8,
-      "pct_of_total": 8.6,
+      "pct_of_total": 8.5,
       "tasks": [
         {
           "task": "Run main HV cables",
@@ -89,11 +89,11 @@
           "hours": 2.0
         },
         {
-          "task": "Manufacture Product - Batt Box 2",
+          "task": "Manufacture Product - Batt Box 1",
           "hours": 0.8
         },
         {
-          "task": "Manufacture Product - Batt Box 1",
+          "task": "Manufacture Product - Batt Box 2",
           "hours": 0.8
         },
         {
@@ -109,7 +109,7 @@
     {
       "project": "LB 82 911",
       "total_hours": 35.2,
-      "pct_of_total": 8.3,
+      "pct_of_total": 8.2,
       "tasks": [
         {
           "task": "Reinstall interior",
@@ -136,7 +136,7 @@
     {
       "project": "Hopkins 65 Silver Cloud",
       "total_hours": 34.0,
-      "pct_of_total": 8.0,
+      "pct_of_total": 7.9,
       "tasks": [
         {
           "task": "Terminate all HV cables",
@@ -163,19 +163,19 @@
           "hours": 2.0
         },
         {
-          "task": "Build and install AC lines",
-          "hours": 1.0
-        },
-        {
           "task": "R&R head unit",
           "hours": 1.0
         },
         {
-          "task": "Terminate all main 12V power cables",
+          "task": "Build and install AC lines",
           "hours": 1.0
         },
         {
           "task": "Terminate charge port wiring",
+          "hours": 1.0
+        },
+        {
+          "task": "Terminate all main 12V power cables",
           "hours": 1.0
         }
       ]
@@ -183,7 +183,7 @@
     {
       "project": "Thacker 46 Woody",
       "total_hours": 34.0,
-      "pct_of_total": 8.0,
+      "pct_of_total": 7.9,
       "tasks": [
         {
           "task": "Terminate all cooling lines",
@@ -234,7 +234,7 @@
     {
       "project": "Jaffe 86 190E",
       "total_hours": 26.5,
-      "pct_of_total": 6.2,
+      "pct_of_total": 6.1,
       "tasks": [
         {
           "task": "Manufacture Product - VC Harness",
@@ -265,7 +265,7 @@
     {
       "project": "ICON Philbrick 41838",
       "total_hours": 24.8,
-      "pct_of_total": 5.8,
+      "pct_of_total": 5.7,
       "tasks": [
         {
           "task": "Manufacture Product - Battery Box 2",
@@ -284,11 +284,11 @@
           "hours": 2.2
         },
         {
-          "task": "Build and install brake lines",
+          "task": "Manufacture Core - PRND Assembly",
           "hours": 2.0
         },
         {
-          "task": "Manufacture Core - PRND Assembly",
+          "task": "Build and install brake lines",
           "hours": 2.0
         },
         {
@@ -316,11 +316,11 @@
           "hours": 1.0
         },
         {
-          "task": "Manufacture Core - PS Pump Mount",
+          "task": "Build Power Brake Assembly",
           "hours": 1.0
         },
         {
-          "task": "Build Power Brake Assembly",
+          "task": "Manufacture Core - PS Pump Mount",
           "hours": 1.0
         }
       ]
@@ -359,11 +359,11 @@
           "hours": 0.8
         },
         {
-          "task": "Set ride height",
+          "task": "Aid in drivetrain noise troublshoot",
           "hours": 0.5
         },
         {
-          "task": "Aid in drivetrain noise troublshoot",
+          "task": "Set ride height",
           "hours": 0.5
         }
       ]
@@ -394,7 +394,19 @@
           "hours": 1.0
         },
         {
+          "task": "Make a game plan for Brakes",
+          "hours": 0.5
+        },
+        {
+          "task": "Terminate all cooling lines",
+          "hours": 0.5
+        },
+        {
           "task": "Install front box",
+          "hours": 0.5
+        },
+        {
+          "task": "Install Evap assembly",
           "hours": 0.5
         },
         {
@@ -418,18 +430,6 @@
           "hours": 0.5
         },
         {
-          "task": "Make a game plan for Brakes",
-          "hours": 0.5
-        },
-        {
-          "task": "Install Evap assembly",
-          "hours": 0.5
-        },
-        {
-          "task": "Terminate all cooling lines",
-          "hours": 0.5
-        },
-        {
           "task": "Run main HV cables",
           "hours": 0.5
         }
@@ -438,7 +438,7 @@
     {
       "project": "Lee 68 Mustang",
       "total_hours": 16.5,
-      "pct_of_total": 3.9,
+      "pct_of_total": 3.8,
       "tasks": [
         {
           "task": "Add secondary sound profile",
@@ -449,7 +449,7 @@
   ],
   "shop_work": {
     "total_hours": 66.0,
-    "pct_of_total": 15.5,
+    "pct_of_total": 15.3,
     "avg_per_person_per_day": 1.03,
     "flagged": true,
     "tech_count": 8,
@@ -485,7 +485,7 @@
     {
       "project": "Miner 95 911",
       "total_hours": 14.0,
-      "pct_of_total": 3.3,
+      "pct_of_total": 3.2,
       "tasks": [
         {
           "task": "Address drivetrain issue",
@@ -515,7 +515,7 @@
     {
       "project": "Kohler E24",
       "total_hours": 4.5,
-      "pct_of_total": 1.1,
+      "pct_of_total": 1.0,
       "tasks": [
         {
           "task": "Address BMS issue",
@@ -530,10 +530,10 @@
     "min_hours": 1.0
   },
   "totals": {
-    "billable_hours": 329.0,
+    "billable_hours": 333.5,
     "non_billable_hours": 97.5,
     "pto_hours": 8.0,
-    "total_hours": 426.5
+    "total_hours": 431.0
   },
-  "generated_at": "2026-12-10T13:35:03Z"
+  "generated_at": "2026-12-10T13:47:43Z"
 }
