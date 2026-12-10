@@ -522,6 +522,17 @@
           "hours": 4.5
         }
       ]
+    },
+    {
+      "project": "Coogan 69 280SL",
+      "total_hours": 4.5,
+      "pct_of_total": 1.0,
+      "tasks": [
+        {
+          "task": "Troubleshoot 12V battery issue",
+          "hours": 4.5
+        }
+      ]
     }
   ],
   "hurters_below_floor": {
@@ -530,10 +541,10 @@
     "min_hours": 1.0
   },
   "totals": {
-    "billable_hours": 333.5,
-    "non_billable_hours": 97.5,
+    "billable_hours": 329.0,
+    "non_billable_hours": 102.0,
     "pto_hours": 8.0,
     "total_hours": 431.0
   },
-  "generated_at": "2026-12-10T15:20:05Z"
+  "generated_at": "2026-12-10T15:32:42Z"
 }
