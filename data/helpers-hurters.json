@@ -101,11 +101,11 @@
           "hours": 0.8
         },
         {
-          "task": "Manufacture Support - HV Cable Tunnel",
+          "task": "Terminate main 12V power cables",
           "hours": 0.5
         },
         {
-          "task": "Terminate main 12V power cables",
+          "task": "Manufacture Support - HV Cable Tunnel",
           "hours": 0.5
         }
       ]
@@ -406,14 +406,6 @@
           "hours": 0.5
         },
         {
-          "task": "Terminate all cooling lines",
-          "hours": 0.5
-        },
-        {
-          "task": "Install front box",
-          "hours": 0.5
-        },
-        {
           "task": "Install charger assembly",
           "hours": 0.5
         },
@@ -431,6 +423,14 @@
         },
         {
           "task": "Assess EPAS install",
+          "hours": 0.5
+        },
+        {
+          "task": "Install front box",
+          "hours": 0.5
+        },
+        {
+          "task": "Terminate all cooling lines",
           "hours": 0.5
         },
         {
@@ -550,5 +550,5 @@
     "pto_hours": 8.0,
     "total_hours": 432.5
   },
-  "generated_at": "2026-12-10T21:02:26Z"
+  "generated_at": "2026-12-10T21:19:25Z"
 }

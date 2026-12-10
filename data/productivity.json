@@ -10,8 +10,8 @@
   "comparisons": {
     "vs_last_month": {
       "label": "vs Last Month",
-      "value": 76.0,
-      "delta": 0.3
+      "value": 75.9,
+      "delta": 0.4
     },
     "vs_last_quarter": {
       "label": "vs Last Quarter Avg",
@@ -102,8 +102,8 @@
     },
     {
       "month": "2026-11",
-      "productivity_pct": 76.0,
-      "billable_hours": 911.2,
+      "productivity_pct": 75.9,
+      "billable_hours": 909.8,
       "total_hours": 1216.2,
       "pto_hours": 18.0
     },
@@ -185,5 +185,5 @@
       "total_hours": 1.5
     }
   ],
-  "generated_at": "2026-12-10T21:02:26Z"
+  "generated_at": "2026-12-10T21:19:25Z"
 }
