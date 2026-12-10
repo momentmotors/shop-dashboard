@@ -22,14 +22,14 @@
         {
           "date": "2026-12-09",
           "day_name": "Wednesday",
-          "is_today": true,
+          "is_today": false,
           "is_weekend": false,
           "events": []
         },
         {
           "date": "2026-12-10",
           "day_name": "Thursday",
-          "is_today": false,
+          "is_today": true,
           "is_weekend": false,
           "events": [
             {
@@ -175,7 +175,12 @@
           "is_weekend": false,
           "events": [
             {
-              "summary": "Dave W Out",
+              "summary": "Billy A Out",
+              "type": "pto",
+              "all_day": true
+            },
+            {
+              "summary": "Devin D Out",
               "type": "pto",
               "all_day": true
             },
@@ -190,12 +195,7 @@
               "all_day": true
             },
             {
-              "summary": "Billy A Out",
-              "type": "pto",
-              "all_day": true
-            },
-            {
-              "summary": "Devin D Out",
+              "summary": "Dave W Out",
               "type": "pto",
               "all_day": true
             }
@@ -327,5 +327,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-09T23:47:12Z"
+  "generated_at": "2026-12-10T00:07:24Z"
 }
