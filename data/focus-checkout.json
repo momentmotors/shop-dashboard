@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T20:03:25.522841Z",
+  "updated_at": "2026-12-10T20:19:55.133119Z",
   "team_id": "9011243300",
   "projects": [
     {
@@ -247,7 +247,7 @@
         "matched_lists": [
           "LB 82 911"
         ],
-        "open_tasks": 22
+        "open_tasks": 21
       },
       "assignees": [
         {
@@ -306,18 +306,6 @@
               "status": "Open",
               "list": "LB 82 911",
               "url": "https://app.clickup.com/t/868mq5vub"
-            }
-          ]
-        },
-        {
-          "name": "Brandon Beaman",
-          "tasks": [
-            {
-              "id": "868me9n2e",
-              "name": "Checkout vehicle",
-              "status": "Open",
-              "list": "LB 82 911",
-              "url": "https://app.clickup.com/t/868me9n2e"
             }
           ]
         },
@@ -728,5 +716,5 @@
       "assignees": []
     }
   ],
-  "generated_at": "2026-12-10T20:02:53Z"
+  "generated_at": "2026-12-10T20:19:31Z"
 }
