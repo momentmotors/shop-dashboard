@@ -2,8 +2,8 @@
   "helpers": [
     {
       "project": "Warke 61 Eldorado",
-      "total_hours": 38.2,
-      "pct_of_total": 8.9,
+      "total_hours": 39.2,
+      "pct_of_total": 9.1,
       "tasks": [
         {
           "task": "Start up vehicle",
@@ -36,6 +36,10 @@
         {
           "task": "Add VC harness mounting provisions",
           "hours": 1.5
+        },
+        {
+          "task": "Troubleshoot fog light issue",
+          "hours": 1.0
         },
         {
           "task": "Replace brake lines",
@@ -163,11 +167,11 @@
           "hours": 2.0
         },
         {
-          "task": "R&R head unit",
+          "task": "Build and install AC lines",
           "hours": 1.0
         },
         {
-          "task": "Build and install AC lines",
+          "task": "R&R head unit",
           "hours": 1.0
         },
         {
@@ -398,15 +402,15 @@
           "hours": 0.5
         },
         {
+          "task": "Install Evap assembly",
+          "hours": 0.5
+        },
+        {
           "task": "Terminate all cooling lines",
           "hours": 0.5
         },
         {
           "task": "Install front box",
-          "hours": 0.5
-        },
-        {
-          "task": "Install Evap assembly",
           "hours": 0.5
         },
         {
@@ -448,9 +452,9 @@
     }
   ],
   "shop_work": {
-    "total_hours": 66.0,
-    "pct_of_total": 15.3,
-    "avg_per_person_per_day": 1.03,
+    "total_hours": 66.5,
+    "pct_of_total": 15.4,
+    "avg_per_person_per_day": 1.04,
     "flagged": true,
     "tech_count": 8,
     "working_days": 8,
@@ -461,7 +465,7 @@
       },
       {
         "label": "Shop Meetings",
-        "hours": 24.8
+        "hours": 25.2
       },
       {
         "label": "Personal Meetings",
@@ -541,10 +545,10 @@
     "min_hours": 1.0
   },
   "totals": {
-    "billable_hours": 329.0,
-    "non_billable_hours": 102.0,
+    "billable_hours": 330.0,
+    "non_billable_hours": 102.5,
     "pto_hours": 8.0,
-    "total_hours": 431.0
+    "total_hours": 432.5
   },
-  "generated_at": "2026-12-10T15:32:42Z"
+  "generated_at": "2026-12-10T15:47:22Z"
 }
