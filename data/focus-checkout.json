@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:03:09.029879Z",
+  "updated_at": "2026-12-11T19:19:01.347290Z",
   "team_id": "9011243300",
   "projects": [
     {
@@ -247,7 +247,7 @@
         "matched_lists": [
           "LB 82 911"
         ],
-        "open_tasks": 21
+        "open_tasks": 20
       },
       "assignees": [
         {
@@ -728,5 +728,5 @@
       "assignees": []
     }
   ],
-  "generated_at": "2026-12-11T19:02:30Z"
+  "generated_at": "2026-12-11T19:18:32Z"
 }
