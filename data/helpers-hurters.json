@@ -2,8 +2,8 @@
   "helpers": [
     {
       "project": "Warke 61 Eldorado",
-      "total_hours": 45.2,
-      "pct_of_total": 9.5,
+      "total_hours": 42.2,
+      "pct_of_total": 8.8,
       "tasks": [
         {
           "task": "Start up vehicle",
@@ -23,10 +23,6 @@
         },
         {
           "task": "Install drive shaft",
-          "hours": 3.0
-        },
-        {
-          "task": "Install PRND assembly",
           "hours": 3.0
         },
         {
@@ -561,6 +557,28 @@
           "hours": 4.5
         }
       ]
+    },
+    {
+      "project": "Warke 61 Eldorado",
+      "total_hours": 3.0,
+      "pct_of_total": 0.6,
+      "tasks": [
+        {
+          "task": "Install PRND assembly",
+          "hours": 3.0
+        }
+      ]
+    },
+    {
+      "project": "Barton 59 Impala",
+      "total_hours": 1.0,
+      "pct_of_total": 0.2,
+      "tasks": [
+        {
+          "task": "Replace Steering box ",
+          "hours": 1.0
+        }
+      ]
     }
   ],
   "hurters_below_floor": {
@@ -569,10 +587,10 @@
     "min_hours": 1.0
   },
   "totals": {
-    "billable_hours": 370.5,
-    "non_billable_hours": 108.0,
+    "billable_hours": 366.5,
+    "non_billable_hours": 112.0,
     "pto_hours": 8.0,
     "total_hours": 478.5
   },
-  "generated_at": "2026-12-11T22:47:08Z"
+  "generated_at": "2026-12-11T23:02:36Z"
 }
