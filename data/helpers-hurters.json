@@ -138,53 +138,6 @@
       ]
     },
     {
-      "project": "Hopkins 65 Silver Cloud",
-      "total_hours": 34.0,
-      "pct_of_total": 7.9,
-      "tasks": [
-        {
-          "task": "Terminate all HV cables",
-          "hours": 11.0
-        },
-        {
-          "task": "Build and install PS lines",
-          "hours": 6.5
-        },
-        {
-          "task": "Install new washer bottle assembly",
-          "hours": 4.5
-        },
-        {
-          "task": "Plumb and install heater system",
-          "hours": 4.0
-        },
-        {
-          "task": "Terminate all cooling lines",
-          "hours": 2.0
-        },
-        {
-          "task": "Manufacture Core - Component Mounting Plates",
-          "hours": 2.0
-        },
-        {
-          "task": "Build and install AC lines",
-          "hours": 1.0
-        },
-        {
-          "task": "R&R head unit",
-          "hours": 1.0
-        },
-        {
-          "task": "Terminate all main 12V power cables",
-          "hours": 1.0
-        },
-        {
-          "task": "Terminate charge port wiring",
-          "hours": 1.0
-        }
-      ]
-    },
-    {
       "project": "Thacker 46 Woody",
       "total_hours": 34.0,
       "pct_of_total": 7.9,
@@ -232,6 +185,53 @@
         {
           "task": "Engineer Support - Condenser Mount",
           "hours": 0.2
+        }
+      ]
+    },
+    {
+      "project": "Hopkins 65 Silver Cloud",
+      "total_hours": 34.0,
+      "pct_of_total": 7.9,
+      "tasks": [
+        {
+          "task": "Terminate all HV cables",
+          "hours": 11.0
+        },
+        {
+          "task": "Build and install PS lines",
+          "hours": 6.5
+        },
+        {
+          "task": "Install new washer bottle assembly",
+          "hours": 4.5
+        },
+        {
+          "task": "Plumb and install heater system",
+          "hours": 4.0
+        },
+        {
+          "task": "Terminate all cooling lines",
+          "hours": 2.0
+        },
+        {
+          "task": "Manufacture Core - Component Mounting Plates",
+          "hours": 2.0
+        },
+        {
+          "task": "Build and install AC lines",
+          "hours": 1.0
+        },
+        {
+          "task": "R&R head unit",
+          "hours": 1.0
+        },
+        {
+          "task": "Terminate charge port wiring",
+          "hours": 1.0
+        },
+        {
+          "task": "Terminate all main 12V power cables",
+          "hours": 1.0
         }
       ]
     },
@@ -288,11 +288,11 @@
           "hours": 2.2
         },
         {
-          "task": "Manufacture Core - PRND Assembly",
+          "task": "Build and install brake lines",
           "hours": 2.0
         },
         {
-          "task": "Build and install brake lines",
+          "task": "Manufacture Core - PRND Assembly",
           "hours": 2.0
         },
         {
@@ -300,11 +300,11 @@
           "hours": 2.0
         },
         {
-          "task": "Build Power Steering Pump Assembly",
+          "task": "Build Dakota Digital Gauge Assembly",
           "hours": 1.5
         },
         {
-          "task": "Build Dakota Digital Gauge Assembly",
+          "task": "Build Power Steering Pump Assembly",
           "hours": 1.5
         },
         {
@@ -363,11 +363,11 @@
           "hours": 0.8
         },
         {
-          "task": "Aid in drivetrain noise troublshoot",
+          "task": "Set ride height",
           "hours": 0.5
         },
         {
-          "task": "Set ride height",
+          "task": "Aid in drivetrain noise troublshoot",
           "hours": 0.5
         }
       ]
@@ -398,31 +398,7 @@
           "hours": 1.0
         },
         {
-          "task": "Wire and install gauges",
-          "hours": 0.5
-        },
-        {
-          "task": "Install Evap assembly",
-          "hours": 0.5
-        },
-        {
-          "task": "Make a game plan for Brakes",
-          "hours": 0.5
-        },
-        {
-          "task": "Terminate all cooling lines",
-          "hours": 0.5
-        },
-        {
-          "task": "Install front box",
-          "hours": 0.5
-        },
-        {
           "task": "Install charger assembly",
-          "hours": 0.5
-        },
-        {
-          "task": "Aid in frame modifications",
           "hours": 0.5
         },
         {
@@ -430,7 +406,31 @@
           "hours": 0.5
         },
         {
+          "task": "Wire and install gauges",
+          "hours": 0.5
+        },
+        {
           "task": "Assess EPAS install",
+          "hours": 0.5
+        },
+        {
+          "task": "Install Evap assembly",
+          "hours": 0.5
+        },
+        {
+          "task": "Terminate all cooling lines",
+          "hours": 0.5
+        },
+        {
+          "task": "Make a game plan for Brakes",
+          "hours": 0.5
+        },
+        {
+          "task": "Install front box",
+          "hours": 0.5
+        },
+        {
+          "task": "Aid in frame modifications",
           "hours": 0.5
         },
         {
@@ -454,10 +454,10 @@
   "shop_work": {
     "total_hours": 66.5,
     "pct_of_total": 15.4,
-    "avg_per_person_per_day": 1.04,
-    "flagged": true,
+    "avg_per_person_per_day": 0.92,
+    "flagged": false,
     "tech_count": 8,
-    "working_days": 8,
+    "working_days": 9,
     "breakdown": [
       {
         "label": "EOD Time Entry/Cleanup",
@@ -550,5 +550,5 @@
     "pto_hours": 8.0,
     "total_hours": 432.5
   },
-  "generated_at": "2026-12-10T23:47:01Z"
+  "generated_at": "2026-12-11T00:07:18Z"
 }
