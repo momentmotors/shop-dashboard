@@ -316,11 +316,11 @@
           "hours": 2.0
         },
         {
-          "task": "Build Power Steering Pump Assembly",
+          "task": "Build Dakota Digital Gauge Assembly",
           "hours": 1.5
         },
         {
-          "task": "Build Dakota Digital Gauge Assembly",
+          "task": "Build Power Steering Pump Assembly",
           "hours": 1.5
         },
         {
@@ -383,11 +383,11 @@
           "hours": 0.8
         },
         {
-          "task": "Set ride height",
+          "task": "Aid in drivetrain noise troublshoot",
           "hours": 0.5
         },
         {
-          "task": "Aid in drivetrain noise troublshoot",
+          "task": "Set ride height",
           "hours": 0.5
         }
       ]
@@ -418,11 +418,19 @@
           "hours": 1.0
         },
         {
-          "task": "Terminate all cooling lines",
+          "task": "Install Evap assembly",
           "hours": 0.5
         },
         {
           "task": "Make a game plan for Brakes",
+          "hours": 0.5
+        },
+        {
+          "task": "Terminate all cooling lines",
+          "hours": 0.5
+        },
+        {
+          "task": "Install front box",
           "hours": 0.5
         },
         {
@@ -439,14 +447,6 @@
         },
         {
           "task": "Wire and install gauges",
-          "hours": 0.5
-        },
-        {
-          "task": "Install front box",
-          "hours": 0.5
-        },
-        {
-          "task": "Install Evap assembly",
           "hours": 0.5
         },
         {
@@ -592,5 +592,5 @@
     "pto_hours": 8.0,
     "total_hours": 478.5
   },
-  "generated_at": "2026-12-11T23:47:04Z"
+  "generated_at": "2026-12-12T00:07:02Z"
 }
