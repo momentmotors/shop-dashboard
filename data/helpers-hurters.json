@@ -168,11 +168,11 @@
           "hours": 2.0
         },
         {
-          "task": "Manufacture Product - Batt Box 1",
+          "task": "Manufacture Product - Batt Box 2",
           "hours": 0.8
         },
         {
-          "task": "Manufacture Product - Batt Box 2",
+          "task": "Manufacture Product - Batt Box 1",
           "hours": 0.8
         },
         {
@@ -231,11 +231,11 @@
           "hours": 3.0
         },
         {
-          "task": "Manufacture Core - PRND Assembly",
+          "task": "Build and install brake lines",
           "hours": 2.0
         },
         {
-          "task": "Build and install brake lines",
+          "task": "Manufacture Core - PRND Assembly",
           "hours": 2.0
         },
         {
@@ -462,30 +462,6 @@
           "hours": 1.0
         },
         {
-          "task": "Wire and install gauges",
-          "hours": 0.5
-        },
-        {
-          "task": "Install throttle pedal",
-          "hours": 0.5
-        },
-        {
-          "task": "Aid in frame modifications",
-          "hours": 0.5
-        },
-        {
-          "task": "Assess EPAS install",
-          "hours": 0.5
-        },
-        {
-          "task": "Install charger assembly",
-          "hours": 0.5
-        },
-        {
-          "task": "Make a game plan for Brakes",
-          "hours": 0.5
-        },
-        {
           "task": "Install Evap assembly",
           "hours": 0.5
         },
@@ -495,6 +471,30 @@
         },
         {
           "task": "Install front box",
+          "hours": 0.5
+        },
+        {
+          "task": "Install charger assembly",
+          "hours": 0.5
+        },
+        {
+          "task": "Aid in frame modifications",
+          "hours": 0.5
+        },
+        {
+          "task": "Install throttle pedal",
+          "hours": 0.5
+        },
+        {
+          "task": "Wire and install gauges",
+          "hours": 0.5
+        },
+        {
+          "task": "Assess EPAS install",
+          "hours": 0.5
+        },
+        {
+          "task": "Make a game plan for Brakes",
           "hours": 0.5
         },
         {
@@ -517,11 +517,11 @@
           "hours": 16.5
         },
         {
-          "task": "Checkout vehicle",
+          "task": "Break in differential",
           "hours": 1.5
         },
         {
-          "task": "Break in differential",
+          "task": "Checkout vehicle",
           "hours": 1.5
         }
       ]
@@ -648,5 +648,5 @@
     "pto_hours": 8.0,
     "total_hours": 548.8
   },
-  "generated_at": "2026-12-13T05:33:41Z"
+  "generated_at": "2026-12-13T05:47:02Z"
 }
