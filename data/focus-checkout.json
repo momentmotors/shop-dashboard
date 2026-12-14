@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T18:04:27.867561Z",
+  "updated_at": "2026-12-14T18:22:29.445378Z",
   "team_id": "9011243300",
   "projects": [
     {
@@ -306,6 +306,18 @@
               "status": "Open",
               "list": "LB 82 911",
               "url": "https://app.clickup.com/t/868mq5vub"
+            }
+          ]
+        },
+        {
+          "name": "Ben Drinkard",
+          "tasks": [
+            {
+              "id": "868man7z6",
+              "name": "Manufacture Core - Rear Battery Pack Lid",
+              "status": "Open",
+              "list": "LB 82 911",
+              "url": "https://app.clickup.com/t/868man7z6"
             }
           ]
         },
@@ -716,5 +728,5 @@
       "assignees": []
     }
   ],
-  "generated_at": "2026-12-14T18:03:54Z"
+  "generated_at": "2026-12-14T18:22:07Z"
 }
