@@ -61,7 +61,7 @@
     },
     {
       "project": "Warke 61 Eldorado",
-      "total_hours": 48.0,
+      "total_hours": 47.5,
       "pct_of_total": 8.7,
       "tasks": [
         {
@@ -118,10 +118,6 @@
         },
         {
           "task": "Charge and test system",
-          "hours": 0.5
-        },
-        {
-          "task": "Install PRND assembly",
           "hours": 0.5
         }
       ]
@@ -616,12 +612,12 @@
     },
     {
       "project": "Warke 61 Eldorado",
-      "total_hours": 3.0,
-      "pct_of_total": 0.5,
+      "total_hours": 3.5,
+      "pct_of_total": 0.6,
       "tasks": [
         {
           "task": "Install PRND assembly",
-          "hours": 3.0
+          "hours": 3.5
         }
       ]
     },
@@ -643,10 +639,10 @@
     "min_hours": 1.0
   },
   "totals": {
-    "billable_hours": 425.2,
-    "non_billable_hours": 123.5,
+    "billable_hours": 424.8,
+    "non_billable_hours": 124.0,
     "pto_hours": 8.0,
     "total_hours": 548.8
   },
-  "generated_at": "2026-12-14T19:02:17Z"
+  "generated_at": "2026-12-14T19:18:44Z"
 }
