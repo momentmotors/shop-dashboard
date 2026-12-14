@@ -20,8 +20,8 @@
     },
     "vs_last_week": {
       "label": "vs Last Week",
-      "value": 76.3,
-      "delta": 1.2
+      "value": 79.8,
+      "delta": -2.3
     },
     "vs_target": {
       "label": "vs Target",
@@ -191,5 +191,5 @@
       "total_hours": 63.5
     }
   ],
-  "generated_at": "2026-12-13T23:46:58Z"
+  "generated_at": "2026-12-14T00:06:46Z"
 }
