@@ -60,69 +60,6 @@
       ]
     },
     {
-      "project": "Warke 61 Eldorado",
-      "total_hours": 47.5,
-      "pct_of_total": 8.7,
-      "tasks": [
-        {
-          "task": "Start up vehicle",
-          "hours": 15.0
-        },
-        {
-          "task": "Install drive shaft",
-          "hours": 8.2
-        },
-        {
-          "task": "Install VC harness",
-          "hours": 5.0
-        },
-        {
-          "task": "Manufacture Product - VC Harness",
-          "hours": 3.2
-        },
-        {
-          "task": "Wire and install gauges",
-          "hours": 3.2
-        },
-        {
-          "task": "Install new rear end",
-          "hours": 2.8
-        },
-        {
-          "task": "Final install components",
-          "hours": 2.5
-        },
-        {
-          "task": "Bleed and test system",
-          "hours": 2.5
-        },
-        {
-          "task": "Add VC harness mounting provisions",
-          "hours": 1.5
-        },
-        {
-          "task": "Calibrate HVAC",
-          "hours": 1.0
-        },
-        {
-          "task": "Troubleshoot fog light issue",
-          "hours": 1.0
-        },
-        {
-          "task": "Replace brake lines",
-          "hours": 0.5
-        },
-        {
-          "task": "Install rear sway bar",
-          "hours": 0.5
-        },
-        {
-          "task": "Charge and test system",
-          "hours": 0.5
-        }
-      ]
-    },
-    {
       "project": "Krafcik 02 Caterham",
       "total_hours": 46.0,
       "pct_of_total": 8.4,
@@ -164,11 +101,11 @@
           "hours": 2.0
         },
         {
-          "task": "Manufacture Product - Batt Box 1",
+          "task": "Manufacture Product - Batt Box 2",
           "hours": 0.8
         },
         {
-          "task": "Manufacture Product - Batt Box 2",
+          "task": "Manufacture Product - Batt Box 1",
           "hours": 0.8
         },
         {
@@ -351,6 +288,61 @@
       ]
     },
     {
+      "project": "Warke 61 Eldorado",
+      "total_hours": 35.5,
+      "pct_of_total": 6.5,
+      "tasks": [
+        {
+          "task": "Install drive shaft",
+          "hours": 8.2
+        },
+        {
+          "task": "Start up vehicle",
+          "hours": 7.8
+        },
+        {
+          "task": "Install VC harness",
+          "hours": 3.8
+        },
+        {
+          "task": "Manufacture Product - VC Harness",
+          "hours": 3.2
+        },
+        {
+          "task": "Wire and install gauges",
+          "hours": 3.2
+        },
+        {
+          "task": "Install new rear end",
+          "hours": 2.8
+        },
+        {
+          "task": "Bleed and test system",
+          "hours": 2.5
+        },
+        {
+          "task": "Add VC harness mounting provisions",
+          "hours": 1.5
+        },
+        {
+          "task": "Calibrate HVAC",
+          "hours": 1.0
+        },
+        {
+          "task": "Replace brake lines",
+          "hours": 0.5
+        },
+        {
+          "task": "Install rear sway bar",
+          "hours": 0.5
+        },
+        {
+          "task": "Charge and test system",
+          "hours": 0.5
+        }
+      ]
+    },
+    {
       "project": "Jaffe 86 190E",
       "total_hours": 35.2,
       "pct_of_total": 6.4,
@@ -513,11 +505,11 @@
           "hours": 16.5
         },
         {
-          "task": "Break in differential",
+          "task": "Checkout vehicle",
           "hours": 1.5
         },
         {
-          "task": "Checkout vehicle",
+          "task": "Break in differential",
           "hours": 1.5
         }
       ]
@@ -558,6 +550,33 @@
     ]
   },
   "project_hurters": [
+    {
+      "project": "Warke 61 Eldorado",
+      "total_hours": 15.5,
+      "pct_of_total": 2.8,
+      "tasks": [
+        {
+          "task": "Start up vehicle",
+          "hours": 7.2
+        },
+        {
+          "task": "Install PRND assembly",
+          "hours": 3.5
+        },
+        {
+          "task": "Final install components",
+          "hours": 2.5
+        },
+        {
+          "task": "Install VC harness",
+          "hours": 1.2
+        },
+        {
+          "task": "Troubleshoot fog light issue",
+          "hours": 1.0
+        }
+      ]
+    },
     {
       "project": "Miner 95 911",
       "total_hours": 14.0,
@@ -611,17 +630,6 @@
       ]
     },
     {
-      "project": "Warke 61 Eldorado",
-      "total_hours": 3.5,
-      "pct_of_total": 0.6,
-      "tasks": [
-        {
-          "task": "Install PRND assembly",
-          "hours": 3.5
-        }
-      ]
-    },
-    {
       "project": "Barton 59 Impala",
       "total_hours": 1.0,
       "pct_of_total": 0.2,
@@ -639,10 +647,10 @@
     "min_hours": 1.0
   },
   "totals": {
-    "billable_hours": 424.8,
-    "non_billable_hours": 124.0,
+    "billable_hours": 412.8,
+    "non_billable_hours": 136.0,
     "pto_hours": 8.0,
     "total_hours": 548.8
   },
-  "generated_at": "2026-12-14T19:18:44Z"
+  "generated_at": "2026-12-14T19:32:08Z"
 }
