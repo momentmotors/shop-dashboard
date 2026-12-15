@@ -2,8 +2,8 @@
   "target_pct": 75,
   "current_month": {
     "month": "2026-12",
-    "productivity_pct": 76.5,
-    "billable_hours": 473.5,
+    "productivity_pct": 75.4,
+    "billable_hours": 466.5,
     "total_hours": 629.8,
     "pto_hours": 11.0
   },
@@ -11,22 +11,22 @@
     "vs_last_month": {
       "label": "vs Last Month",
       "value": 75.9,
-      "delta": 0.6
+      "delta": -0.5
     },
     "vs_last_quarter": {
       "label": "vs Last Quarter Avg",
       "value": 76.1,
-      "delta": 0.4
+      "delta": -0.7
     },
     "vs_last_week": {
       "label": "vs Last Week",
       "value": 77.3,
-      "delta": -0.8
+      "delta": -1.9
     },
     "vs_target": {
       "label": "vs Target",
       "value": 75,
-      "delta": 1.5
+      "delta": 0.4
     }
   },
   "monthly": [
@@ -109,8 +109,8 @@
     },
     {
       "month": "2026-12",
-      "productivity_pct": 76.5,
-      "billable_hours": 473.5,
+      "productivity_pct": 75.4,
+      "billable_hours": 466.5,
       "total_hours": 629.8,
       "pto_hours": 11.0
     }
@@ -130,8 +130,8 @@
     },
     {
       "week": "2026-W51",
-      "productivity_pct": 85.8,
-      "billable_hours": 55.8,
+      "productivity_pct": 75.0,
+      "billable_hours": 48.8,
       "total_hours": 65.0
     }
   ],
@@ -204,10 +204,10 @@
     },
     {
       "date": "2026-12-14",
-      "productivity_pct": 85.8,
-      "billable_hours": 55.8,
+      "productivity_pct": 75.0,
+      "billable_hours": 48.8,
       "total_hours": 65.0
     }
   ],
-  "generated_at": "2026-12-15T17:32:37Z"
+  "generated_at": "2026-12-15T17:47:17Z"
 }
