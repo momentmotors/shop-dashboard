@@ -58,11 +58,11 @@
           "hours": 1.0
         },
         {
-          "task": "Document HVAC Sub",
+          "task": "Wire HVAC sub",
           "hours": 1.0
         },
         {
-          "task": "Wire HVAC sub",
+          "task": "Document HVAC Sub",
           "hours": 1.0
         },
         {
@@ -490,7 +490,7 @@
           "hours": 1.0
         },
         {
-          "task": "Install throttle pedal",
+          "task": "Aid in frame modifications",
           "hours": 0.5
         },
         {
@@ -498,11 +498,15 @@
           "hours": 0.5
         },
         {
-          "task": "Terminate all cooling lines",
+          "task": "Install throttle pedal",
           "hours": 0.5
         },
         {
           "task": "Wire and install gauges",
+          "hours": 0.5
+        },
+        {
+          "task": "Terminate all cooling lines",
           "hours": 0.5
         },
         {
@@ -519,10 +523,6 @@
         },
         {
           "task": "Install charger assembly",
-          "hours": 0.5
-        },
-        {
-          "task": "Aid in frame modifications",
           "hours": 0.5
         },
         {
@@ -558,10 +558,10 @@
   "shop_work": {
     "total_hours": 92.8,
     "pct_of_total": 15.0,
-    "avg_per_person_per_day": 1.05,
-    "flagged": true,
+    "avg_per_person_per_day": 0.97,
+    "flagged": false,
     "tech_count": 8,
-    "working_days": 11,
+    "working_days": 12,
     "breakdown": [
       {
         "label": "EOD Time Entry/Cleanup",
@@ -692,5 +692,5 @@
     "pto_hours": 11.0,
     "total_hours": 618.8
   },
-  "generated_at": "2026-12-15T23:46:18Z"
+  "generated_at": "2026-12-16T00:06:42Z"
 }
