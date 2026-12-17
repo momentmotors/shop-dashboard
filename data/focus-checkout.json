@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:02:15.801691Z",
+  "updated_at": "2026-12-17T22:17:14.808648Z",
   "team_id": "9011243300",
   "projects": [
     {
@@ -359,7 +359,7 @@
         "matched_lists": [
           "Lee 68 Mustang"
         ],
-        "open_tasks": 8
+        "open_tasks": 7
       },
       "assignees": [
         {
@@ -371,13 +371,6 @@
               "status": "Open",
               "list": "Lee 68 Mustang",
               "url": "https://app.clickup.com/t/868mtfp8t"
-            },
-            {
-              "id": "868mtfmbz",
-              "name": "Break in differential",
-              "status": "Open",
-              "list": "Lee 68 Mustang",
-              "url": "https://app.clickup.com/t/868mtfmbz"
             },
             {
               "id": "868kvft7k",
@@ -740,5 +733,5 @@
       "assignees": []
     }
   ],
-  "generated_at": "2026-12-17T22:01:54Z"
+  "generated_at": "2026-12-17T22:16:55Z"
 }
