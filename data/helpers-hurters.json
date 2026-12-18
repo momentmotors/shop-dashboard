@@ -121,11 +121,11 @@
           "hours": 1.2
         },
         {
-          "task": "Manufacture Product - Batt Box 1",
+          "task": "Manufacture Product - Batt Box 2",
           "hours": 0.8
         },
         {
-          "task": "Manufacture Product - Batt Box 2",
+          "task": "Manufacture Product - Batt Box 1",
           "hours": 0.8
         },
         {
@@ -337,11 +337,11 @@
           "hours": 5.2
         },
         {
-          "task": "Manufacture Product - Battery Box 1",
+          "task": "Manufacture Product - Battery Box 3",
           "hours": 3.5
         },
         {
-          "task": "Manufacture Product - Battery Box 3",
+          "task": "Manufacture Product - Battery Box 1",
           "hours": 3.5
         },
         {
@@ -349,11 +349,11 @@
           "hours": 3.0
         },
         {
-          "task": "Build Power Steering Pump Assembly",
+          "task": "Build Power Brake Assembly",
           "hours": 3.0
         },
         {
-          "task": "Build Power Brake Assembly",
+          "task": "Build Power Steering Pump Assembly",
           "hours": 3.0
         },
         {
@@ -545,19 +545,11 @@
           "hours": 1.0
         },
         {
-          "task": "Install front box",
-          "hours": 0.5
-        },
-        {
           "task": "Terminate all cooling lines",
           "hours": 0.5
         },
         {
-          "task": "Make a game plan for Brakes",
-          "hours": 0.5
-        },
-        {
-          "task": "Install Evap assembly",
+          "task": "Install front box",
           "hours": 0.5
         },
         {
@@ -581,6 +573,14 @@
           "hours": 0.5
         },
         {
+          "task": "Make a game plan for Brakes",
+          "hours": 0.5
+        },
+        {
+          "task": "Install Evap assembly",
+          "hours": 0.5
+        },
+        {
           "task": "Run main HV cables",
           "hours": 0.5
         },
@@ -598,10 +598,10 @@
   "shop_work": {
     "total_hours": 113.0,
     "pct_of_total": 15.1,
-    "avg_per_person_per_day": 1.09,
+    "avg_per_person_per_day": 1.01,
     "flagged": true,
     "tech_count": 8,
-    "working_days": 13,
+    "working_days": 14,
     "breakdown": [
       {
         "label": "EOD Time Entry/Cleanup",
@@ -743,5 +743,5 @@
     "pto_hours": 11.0,
     "total_hours": 748.8
   },
-  "generated_at": "2026-12-17T23:46:33Z"
+  "generated_at": "2026-12-18T00:05:54Z"
 }
