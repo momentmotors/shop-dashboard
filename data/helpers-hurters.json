@@ -263,11 +263,11 @@
           "hours": 1.2
         },
         {
-          "task": "Manufacture Product - Batt Box 1",
+          "task": "Manufacture Product - Batt Box 2",
           "hours": 0.8
         },
         {
-          "task": "Manufacture Product - Batt Box 2",
+          "task": "Manufacture Product - Batt Box 1",
           "hours": 0.8
         },
         {
@@ -401,11 +401,11 @@
           "hours": 3.0
         },
         {
-          "task": "Manufacture Core - PRND Assembly",
+          "task": "Build and install brake lines",
           "hours": 2.0
         },
         {
-          "task": "Build and install brake lines",
+          "task": "Manufacture Core - PRND Assembly",
           "hours": 2.0
         },
         {
@@ -617,7 +617,7 @@
           "hours": 1.0
         },
         {
-          "task": "Make a game plan for Brakes",
+          "task": "Install front box",
           "hours": 0.5
         },
         {
@@ -625,7 +625,11 @@
           "hours": 0.5
         },
         {
-          "task": "Install front box",
+          "task": "Make a game plan for Brakes",
+          "hours": 0.5
+        },
+        {
+          "task": "Install Evap assembly",
           "hours": 0.5
         },
         {
@@ -646,10 +650,6 @@
         },
         {
           "task": "Assess EPAS install",
-          "hours": 0.5
-        },
-        {
-          "task": "Install Evap assembly",
           "hours": 0.5
         },
         {
@@ -815,5 +815,5 @@
     "pto_hours": 11.0,
     "total_hours": 862.2
   },
-  "generated_at": "2026-12-19T23:46:27Z"
+  "generated_at": "2026-12-20T00:05:08Z"
 }
