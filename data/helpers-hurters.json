@@ -617,6 +617,26 @@
           "hours": 1.0
         },
         {
+          "task": "Aid in frame modifications",
+          "hours": 0.5
+        },
+        {
+          "task": "Install throttle pedal",
+          "hours": 0.5
+        },
+        {
+          "task": "Assess EPAS install",
+          "hours": 0.5
+        },
+        {
+          "task": "Install Evap assembly",
+          "hours": 0.5
+        },
+        {
+          "task": "Wire and install gauges",
+          "hours": 0.5
+        },
+        {
           "task": "Install front box",
           "hours": 0.5
         },
@@ -629,27 +649,7 @@
           "hours": 0.5
         },
         {
-          "task": "Install Evap assembly",
-          "hours": 0.5
-        },
-        {
           "task": "Install charger assembly",
-          "hours": 0.5
-        },
-        {
-          "task": "Aid in frame modifications",
-          "hours": 0.5
-        },
-        {
-          "task": "Install throttle pedal",
-          "hours": 0.5
-        },
-        {
-          "task": "Wire and install gauges",
-          "hours": 0.5
-        },
-        {
-          "task": "Assess EPAS install",
           "hours": 0.5
         },
         {
@@ -815,5 +815,5 @@
     "pto_hours": 11.0,
     "total_hours": 862.2
   },
-  "generated_at": "2026-12-20T05:46:43Z"
+  "generated_at": "2026-12-20T06:03:12Z"
 }
