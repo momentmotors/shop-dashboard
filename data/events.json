@@ -1,70 +1,14 @@
 {
   "weeks": [
     {
-      "week_start": "2026-12-14",
-      "week_label": "Week of Dec 14",
-      "is_current_week": true,
-      "days": [
-        {
-          "date": "2026-12-14",
-          "day_name": "Monday",
-          "is_today": false,
-          "is_weekend": false,
-          "events": []
-        },
-        {
-          "date": "2026-12-15",
-          "day_name": "Tuesday",
-          "is_today": false,
-          "is_weekend": false,
-          "events": []
-        },
-        {
-          "date": "2026-12-16",
-          "day_name": "Wednesday",
-          "is_today": false,
-          "is_weekend": false,
-          "events": []
-        },
-        {
-          "date": "2026-12-17",
-          "day_name": "Thursday",
-          "is_today": false,
-          "is_weekend": false,
-          "events": []
-        },
-        {
-          "date": "2026-12-18",
-          "day_name": "Friday",
-          "is_today": false,
-          "is_weekend": false,
-          "events": []
-        },
-        {
-          "date": "2026-12-19",
-          "day_name": "Saturday",
-          "is_today": false,
-          "is_weekend": true,
-          "events": []
-        },
-        {
-          "date": "2026-12-20",
-          "day_name": "Sunday",
-          "is_today": true,
-          "is_weekend": true,
-          "events": []
-        }
-      ]
-    },
-    {
       "week_start": "2026-12-21",
       "week_label": "Week of Dec 21",
-      "is_current_week": false,
+      "is_current_week": true,
       "days": [
         {
           "date": "2026-12-21",
           "day_name": "Monday",
-          "is_today": false,
+          "is_today": true,
           "is_weekend": false,
           "events": [
             {
@@ -94,12 +38,12 @@
           "is_weekend": false,
           "events": [
             {
-              "summary": "Billy A Out",
+              "summary": "Dave W Out",
               "type": "pto",
               "all_day": true
             },
             {
-              "summary": "Dave W Out",
+              "summary": "Billy A Out",
               "type": "pto",
               "all_day": true
             }
@@ -112,6 +56,11 @@
           "is_weekend": false,
           "events": [
             {
+              "summary": "Dave W Out",
+              "type": "pto",
+              "all_day": true
+            },
+            {
               "summary": "Billy A Out",
               "type": "pto",
               "all_day": true
@@ -122,17 +71,12 @@
               "all_day": true
             },
             {
-              "summary": "Dave W Out",
+              "summary": "Noah S Out",
               "type": "pto",
               "all_day": true
             },
             {
               "summary": "Devin D Out",
-              "type": "pto",
-              "all_day": true
-            },
-            {
-              "summary": "Noah S Out",
               "type": "pto",
               "all_day": true
             }
@@ -330,7 +274,63 @@
           "events": []
         }
       ]
+    },
+    {
+      "week_start": "2027-01-11",
+      "week_label": "Week of Jan 11",
+      "is_current_week": false,
+      "days": [
+        {
+          "date": "2027-01-11",
+          "day_name": "Monday",
+          "is_today": false,
+          "is_weekend": false,
+          "events": []
+        },
+        {
+          "date": "2027-01-12",
+          "day_name": "Tuesday",
+          "is_today": false,
+          "is_weekend": false,
+          "events": []
+        },
+        {
+          "date": "2027-01-13",
+          "day_name": "Wednesday",
+          "is_today": false,
+          "is_weekend": false,
+          "events": []
+        },
+        {
+          "date": "2027-01-14",
+          "day_name": "Thursday",
+          "is_today": false,
+          "is_weekend": false,
+          "events": []
+        },
+        {
+          "date": "2027-01-15",
+          "day_name": "Friday",
+          "is_today": false,
+          "is_weekend": false,
+          "events": []
+        },
+        {
+          "date": "2027-01-16",
+          "day_name": "Saturday",
+          "is_today": false,
+          "is_weekend": true,
+          "events": []
+        },
+        {
+          "date": "2027-01-17",
+          "day_name": "Sunday",
+          "is_today": false,
+          "is_weekend": true,
+          "events": []
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-20T23:46:48Z"
+  "generated_at": "2026-12-21T00:05:02Z"
 }
