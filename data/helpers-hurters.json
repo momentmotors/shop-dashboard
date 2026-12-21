@@ -84,85 +84,6 @@
       ]
     },
     {
-      "project": "Warke 61 Eldorado",
-      "total_hours": 79.2,
-      "pct_of_total": 9.2,
-      "tasks": [
-        {
-          "task": "Install PRND assembly",
-          "hours": 17.0
-        },
-        {
-          "task": "Install coilovers",
-          "hours": 9.8
-        },
-        {
-          "task": "Install drive shaft",
-          "hours": 8.2
-        },
-        {
-          "task": "Start up vehicle",
-          "hours": 7.8
-        },
-        {
-          "task": "Install new rear end",
-          "hours": 5.8
-        },
-        {
-          "task": "Bleed and test system",
-          "hours": 5.5
-        },
-        {
-          "task": "Balance DS",
-          "hours": 4.0
-        },
-        {
-          "task": "Bleed and test brakes",
-          "hours": 4.0
-        },
-        {
-          "task": "Install VC harness",
-          "hours": 3.8
-        },
-        {
-          "task": "Manufacture Product - VC Harness",
-          "hours": 3.2
-        },
-        {
-          "task": "Wire and install gauges",
-          "hours": 3.2
-        },
-        {
-          "task": "Replace brake lines",
-          "hours": 2.0
-        },
-        {
-          "task": "Add VC harness mounting provisions",
-          "hours": 1.5
-        },
-        {
-          "task": "Calibrate HVAC",
-          "hours": 1.0
-        },
-        {
-          "task": "Checkout vehicle",
-          "hours": 1.0
-        },
-        {
-          "task": "Install rear sway bar",
-          "hours": 0.5
-        },
-        {
-          "task": "Charge and test system",
-          "hours": 0.5
-        },
-        {
-          "task": "Perform safety inspection",
-          "hours": 0.5
-        }
-      ]
-    },
-    {
       "project": "Jaffe 86 190E",
       "total_hours": 76.2,
       "pct_of_total": 8.8,
@@ -459,6 +380,81 @@
       ]
     },
     {
+      "project": "Warke 61 Eldorado",
+      "total_hours": 62.2,
+      "pct_of_total": 7.2,
+      "tasks": [
+        {
+          "task": "Install coilovers",
+          "hours": 9.8
+        },
+        {
+          "task": "Install drive shaft",
+          "hours": 8.2
+        },
+        {
+          "task": "Start up vehicle",
+          "hours": 7.8
+        },
+        {
+          "task": "Install new rear end",
+          "hours": 5.8
+        },
+        {
+          "task": "Bleed and test system",
+          "hours": 5.5
+        },
+        {
+          "task": "Balance DS",
+          "hours": 4.0
+        },
+        {
+          "task": "Bleed and test brakes",
+          "hours": 4.0
+        },
+        {
+          "task": "Install VC harness",
+          "hours": 3.8
+        },
+        {
+          "task": "Manufacture Product - VC Harness",
+          "hours": 3.2
+        },
+        {
+          "task": "Wire and install gauges",
+          "hours": 3.2
+        },
+        {
+          "task": "Replace brake lines",
+          "hours": 2.0
+        },
+        {
+          "task": "Add VC harness mounting provisions",
+          "hours": 1.5
+        },
+        {
+          "task": "Calibrate HVAC",
+          "hours": 1.0
+        },
+        {
+          "task": "Checkout vehicle",
+          "hours": 1.0
+        },
+        {
+          "task": "Install rear sway bar",
+          "hours": 0.5
+        },
+        {
+          "task": "Charge and test system",
+          "hours": 0.5
+        },
+        {
+          "task": "Perform safety inspection",
+          "hours": 0.5
+        }
+      ]
+    },
+    {
       "project": "LB 82 911",
       "total_hours": 44.2,
       "pct_of_total": 5.1,
@@ -708,16 +704,16 @@
   "project_hurters": [
     {
       "project": "Warke 61 Eldorado",
-      "total_hours": 15.5,
-      "pct_of_total": 1.8,
+      "total_hours": 32.5,
+      "pct_of_total": 3.8,
       "tasks": [
+        {
+          "task": "Install PRND assembly",
+          "hours": 20.5
+        },
         {
           "task": "Start up vehicle",
           "hours": 7.2
-        },
-        {
-          "task": "Install PRND assembly",
-          "hours": 3.5
         },
         {
           "task": "Final install components",
@@ -730,6 +726,21 @@
         {
           "task": "Troubleshoot fog light issue",
           "hours": 1.0
+        }
+      ]
+    },
+    {
+      "project": "Barton 59 Impala",
+      "total_hours": 16.2,
+      "pct_of_total": 1.9,
+      "tasks": [
+        {
+          "task": "Replace Steering box ",
+          "hours": 12.8
+        },
+        {
+          "task": "Address exterior NVH issues",
+          "hours": 3.5
         }
       ]
     },
@@ -764,13 +775,13 @@
       ]
     },
     {
-      "project": "Barton 59 Impala",
-      "total_hours": 12.8,
-      "pct_of_total": 1.5,
+      "project": "Coogan 69 280SL",
+      "total_hours": 6.8,
+      "pct_of_total": 0.8,
       "tasks": [
         {
-          "task": "Replace Steering box ",
-          "hours": 12.8
+          "task": "Troubleshoot 12V battery issue",
+          "hours": 6.8
         }
       ]
     },
@@ -781,17 +792,6 @@
       "tasks": [
         {
           "task": "Address BMS issue",
-          "hours": 4.5
-        }
-      ]
-    },
-    {
-      "project": "Coogan 69 280SL",
-      "total_hours": 4.5,
-      "pct_of_total": 0.5,
-      "tasks": [
-        {
-          "task": "Troubleshoot 12V battery issue",
           "hours": 4.5
         }
       ]
@@ -814,10 +814,10 @@
     "min_hours": 1.0
   },
   "totals": {
-    "billable_hours": 668.0,
-    "non_billable_hours": 196.8,
+    "billable_hours": 645.2,
+    "non_billable_hours": 219.5,
     "pto_hours": 11.0,
     "total_hours": 864.8
   },
-  "generated_at": "2026-12-21T17:16:37Z"
+  "generated_at": "2026-12-21T17:31:58Z"
 }
