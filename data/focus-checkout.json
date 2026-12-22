@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T20:17:06.099970Z",
+  "updated_at": "2026-12-22T20:32:20.723691Z",
   "team_id": "9011243300",
   "projects": [
     {
@@ -414,7 +414,7 @@
         "matched_lists": [
           "Nolan 70 Challenger"
         ],
-        "open_tasks": 28
+        "open_tasks": 27
       },
       "assignees": [
         {
@@ -515,13 +515,6 @@
               "status": "Open",
               "list": "Nolan 70 Challenger",
               "url": "https://app.clickup.com/t/1gacn4pq799"
-            },
-            {
-              "id": "868g3nhe1",
-              "name": "Set preliminary alignment",
-              "status": "Open",
-              "list": "Nolan 70 Challenger",
-              "url": "https://app.clickup.com/t/868g3nhe1"
             },
             {
               "id": "1gacn4ptaw2",
@@ -687,5 +680,5 @@
       "assignees": []
     }
   ],
-  "generated_at": "2026-12-22T20:16:44Z"
+  "generated_at": "2026-12-22T20:32:00Z"
 }
