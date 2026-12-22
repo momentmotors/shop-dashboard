@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:32:11.440647Z",
+  "updated_at": "2026-12-22T17:47:29.800063Z",
   "team_id": "9011243300",
   "projects": [
     {
@@ -234,7 +234,7 @@
         "matched_lists": [
           "LB 82 911"
         ],
-        "open_tasks": 21
+        "open_tasks": 20
       },
       "assignees": [
         {
@@ -253,13 +253,6 @@
               "status": "Open",
               "list": "LB 82 911",
               "url": "https://app.clickup.com/t/868man6bk"
-            },
-            {
-              "id": "868man7z6",
-              "name": "Manufacture Core - Rear Battery Pack Lid",
-              "status": "Open",
-              "list": "LB 82 911",
-              "url": "https://app.clickup.com/t/868man7z6"
             },
             {
               "id": "868mnygkc",
@@ -293,18 +286,6 @@
               "status": "Open",
               "list": "LB 82 911",
               "url": "https://app.clickup.com/t/868mq5vub"
-            }
-          ]
-        },
-        {
-          "name": "Ben Drinkard",
-          "tasks": [
-            {
-              "id": "868man7z6",
-              "name": "Manufacture Core - Rear Battery Pack Lid",
-              "status": "Open",
-              "list": "LB 82 911",
-              "url": "https://app.clickup.com/t/868man7z6"
             }
           ]
         },
@@ -433,7 +414,7 @@
         "matched_lists": [
           "Nolan 70 Challenger"
         ],
-        "open_tasks": 30
+        "open_tasks": 28
       },
       "assignees": [
         {
@@ -445,13 +426,6 @@
               "status": "Open",
               "list": "Nolan 70 Challenger",
               "url": "https://app.clickup.com/t/868mvpgb9"
-            },
-            {
-              "id": "868gvzk8g",
-              "name": "Charge and test system",
-              "status": "Open",
-              "list": "Nolan 70 Challenger",
-              "url": "https://app.clickup.com/t/868gvzk8g"
             },
             {
               "id": "868mnchy6",
@@ -466,13 +440,6 @@
               "status": "Open",
               "list": "Nolan 70 Challenger",
               "url": "https://app.clickup.com/t/868hpj5n4"
-            },
-            {
-              "id": "868hphhm2",
-              "name": "Install HVAC controls",
-              "status": "Open",
-              "list": "Nolan 70 Challenger",
-              "url": "https://app.clickup.com/t/868hphhm2"
             },
             {
               "id": "868hphrf5",
@@ -720,5 +687,5 @@
       "assignees": []
     }
   ],
-  "generated_at": "2026-12-22T17:31:46Z"
+  "generated_at": "2026-12-22T17:47:01Z"
 }
