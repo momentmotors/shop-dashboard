@@ -3,7 +3,7 @@
     {
       "project": "Hopkins 65 Silver Cloud",
       "total_hours": 95.2,
-      "pct_of_total": 9.9,
+      "pct_of_total": 9.6,
       "tasks": [
         {
           "task": "Build and install PS lines",
@@ -93,8 +93,8 @@
     },
     {
       "project": "Jaffe 86 190E",
-      "total_hours": 82.8,
-      "pct_of_total": 8.6,
+      "total_hours": 83.0,
+      "pct_of_total": 8.3,
       "tasks": [
         {
           "task": "Manufacture Product - VC Harness",
@@ -130,7 +130,7 @@
         },
         {
           "task": "Start up vehicle",
-          "hours": 1.0
+          "hours": 1.2
         },
         {
           "task": "Wire HVAC sub",
@@ -139,84 +139,9 @@
       ]
     },
     {
-      "project": "Thacker 46 Woody",
-      "total_hours": 77.0,
-      "pct_of_total": 8.0,
-      "tasks": [
-        {
-          "task": "Terminate all cooling lines",
-          "hours": 16.0
-        },
-        {
-          "task": "Terminate all HV cables",
-          "hours": 14.8
-        },
-        {
-          "task": "Install new clutch switch",
-          "hours": 8.0
-        },
-        {
-          "task": "Run main HV cables",
-          "hours": 6.0
-        },
-        {
-          "task": "Install rear box",
-          "hours": 5.0
-        },
-        {
-          "task": "Run main cooling lines",
-          "hours": 4.8
-        },
-        {
-          "task": "Engineer Core - PRND Mount",
-          "hours": 4.5
-        },
-        {
-          "task": "Final install components",
-          "hours": 4.2
-        },
-        {
-          "task": "Install front box",
-          "hours": 4.2
-        },
-        {
-          "task": "Manufacture Core - Battery Pack Lids",
-          "hours": 2.2
-        },
-        {
-          "task": "Manufacture Core - Component Mounting Plates",
-          "hours": 2.0
-        },
-        {
-          "task": "Spec and order driveshaft",
-          "hours": 2.0
-        },
-        {
-          "task": "Prep column for PRND",
-          "hours": 1.0
-        },
-        {
-          "task": "Engineer Support - Condenser Mount",
-          "hours": 0.8
-        },
-        {
-          "task": "Start up vehicle",
-          "hours": 0.8
-        },
-        {
-          "task": "Terminate all main 12V power cables",
-          "hours": 0.5
-        },
-        {
-          "task": "Engineer Core - Power Brake Mounts",
-          "hours": 0.2
-        }
-      ]
-    },
-    {
       "project": "Krafcik 02 Caterham",
-      "total_hours": 76.8,
-      "pct_of_total": 8.0,
+      "total_hours": 81.0,
+      "pct_of_total": 8.1,
       "tasks": [
         {
           "task": "Terminate all HV cables",
@@ -229,6 +154,10 @@
         {
           "task": "Run main cooling lines",
           "hours": 8.2
+        },
+        {
+          "task": "Add harness mounting provisions",
+          "hours": 7.0
         },
         {
           "task": "Terminate main 12V power cables",
@@ -252,10 +181,6 @@
         },
         {
           "task": "Final install components",
-          "hours": 3.0
-        },
-        {
-          "task": "Add harness mounting provisions",
           "hours": 3.0
         },
         {
@@ -289,25 +214,29 @@
         {
           "task": "Install PRND assembly",
           "hours": 0.5
+        },
+        {
+          "task": "Manufacture Product - VC Harness",
+          "hours": 0.2
         }
       ]
     },
     {
       "project": "ICON Philbrick 41838",
-      "total_hours": 71.5,
-      "pct_of_total": 7.4,
+      "total_hours": 79.2,
+      "pct_of_total": 8.0,
       "tasks": [
         {
+          "task": "Test Product - VC Harness",
+          "hours": 13.5
+        },
+        {
           "task": "Manufacture Product - HV Junction Box",
-          "hours": 10.5
+          "hours": 11.8
         },
         {
           "task": "Manufacture Product - Battery Box 2",
           "hours": 7.5
-        },
-        {
-          "task": "Test Product - VC Harness",
-          "hours": 7.0
         },
         {
           "task": "Build Front Platform Assembly",
@@ -318,11 +247,11 @@
           "hours": 5.2
         },
         {
-          "task": "Manufacture Product - Battery Box 3",
+          "task": "Manufacture Product - Battery Box 1",
           "hours": 3.5
         },
         {
-          "task": "Manufacture Product - Battery Box 1",
+          "task": "Manufacture Product - Battery Box 3",
           "hours": 3.5
         },
         {
@@ -396,9 +325,84 @@
       ]
     },
     {
+      "project": "Thacker 46 Woody",
+      "total_hours": 77.0,
+      "pct_of_total": 7.7,
+      "tasks": [
+        {
+          "task": "Terminate all cooling lines",
+          "hours": 16.0
+        },
+        {
+          "task": "Terminate all HV cables",
+          "hours": 14.8
+        },
+        {
+          "task": "Install new clutch switch",
+          "hours": 8.0
+        },
+        {
+          "task": "Run main HV cables",
+          "hours": 6.0
+        },
+        {
+          "task": "Install rear box",
+          "hours": 5.0
+        },
+        {
+          "task": "Run main cooling lines",
+          "hours": 4.8
+        },
+        {
+          "task": "Engineer Core - PRND Mount",
+          "hours": 4.5
+        },
+        {
+          "task": "Final install components",
+          "hours": 4.2
+        },
+        {
+          "task": "Install front box",
+          "hours": 4.2
+        },
+        {
+          "task": "Manufacture Core - Battery Pack Lids",
+          "hours": 2.2
+        },
+        {
+          "task": "Manufacture Core - Component Mounting Plates",
+          "hours": 2.0
+        },
+        {
+          "task": "Spec and order driveshaft",
+          "hours": 2.0
+        },
+        {
+          "task": "Prep column for PRND",
+          "hours": 1.0
+        },
+        {
+          "task": "Engineer Support - Condenser Mount",
+          "hours": 0.8
+        },
+        {
+          "task": "Start up vehicle",
+          "hours": 0.8
+        },
+        {
+          "task": "Terminate all main 12V power cables",
+          "hours": 0.5
+        },
+        {
+          "task": "Engineer Core - Power Brake Mounts",
+          "hours": 0.2
+        }
+      ]
+    },
+    {
       "project": "Warke 61 Eldorado",
       "total_hours": 62.8,
-      "pct_of_total": 6.5,
+      "pct_of_total": 6.3,
       "tasks": [
         {
           "task": "Install coilovers",
@@ -472,12 +476,16 @@
     },
     {
       "project": "Richardson 72 240Z",
-      "total_hours": 46.2,
-      "pct_of_total": 4.8,
+      "total_hours": 52.2,
+      "pct_of_total": 5.2,
       "tasks": [
         {
           "task": "Run main HV cables",
           "hours": 15.0
+        },
+        {
+          "task": "Install sound deadening",
+          "hours": 7.0
         },
         {
           "task": "Install rear box",
@@ -485,10 +493,6 @@
         },
         {
           "task": "Manufacture Core - Rear Batt Pack Mounts",
-          "hours": 4.5
-        },
-        {
-          "task": "Install sound deadening",
           "hours": 4.5
         },
         {
@@ -504,7 +508,15 @@
           "hours": 2.8
         },
         {
+          "task": "Manufacture Core - Front Batt Pack Mounts",
+          "hours": 2.5
+        },
+        {
           "task": "Manufacture Core -Drivetrain Mounts",
+          "hours": 2.5
+        },
+        {
+          "task": "Install front box",
           "hours": 2.5
         },
         {
@@ -516,10 +528,6 @@
           "hours": 1.5
         },
         {
-          "task": "Manufacture Core - Front Batt Pack Mounts",
-          "hours": 1.5
-        },
-        {
           "task": "Manufacture Core - Component Mounting Plates",
           "hours": 0.5
         }
@@ -527,12 +535,12 @@
     },
     {
       "project": "LB 82 911",
-      "total_hours": 45.8,
-      "pct_of_total": 4.7,
+      "total_hours": 46.2,
+      "pct_of_total": 4.6,
       "tasks": [
         {
           "task": "Reinstall interior",
-          "hours": 14.2
+          "hours": 14.8
         },
         {
           "task": "Modify and install seats",
@@ -563,7 +571,7 @@
     {
       "project": "Nolan 70 Challenger",
       "total_hours": 37.2,
-      "pct_of_total": 3.9,
+      "pct_of_total": 3.7,
       "tasks": [
         {
           "task": "Troubleshoot steering issue",
@@ -618,7 +626,7 @@
     {
       "project": "Cohn 64 Corvette",
       "total_hours": 23.2,
-      "pct_of_total": 2.4,
+      "pct_of_total": 2.3,
       "tasks": [
         {
           "task": "Take initial scans",
@@ -645,6 +653,10 @@
           "hours": 1.0
         },
         {
+          "task": "Install front box",
+          "hours": 0.5
+        },
+        {
           "task": "Install charger assembly",
           "hours": 0.5
         },
@@ -665,7 +677,7 @@
           "hours": 0.5
         },
         {
-          "task": "Install Evap assembly",
+          "task": "Terminate all cooling lines",
           "hours": 0.5
         },
         {
@@ -673,11 +685,7 @@
           "hours": 0.5
         },
         {
-          "task": "Install front box",
-          "hours": 0.5
-        },
-        {
-          "task": "Terminate all cooling lines",
+          "task": "Install Evap assembly",
           "hours": 0.5
         },
         {
@@ -696,20 +704,20 @@
     }
   ],
   "shop_work": {
-    "total_hours": 149.0,
-    "pct_of_total": 15.5,
-    "avg_per_person_per_day": 1.03,
+    "total_hours": 153.5,
+    "pct_of_total": 15.4,
+    "avg_per_person_per_day": 1.07,
     "flagged": true,
     "tech_count": 8,
     "working_days": 18,
     "breakdown": [
       {
         "label": "EOD Time Entry/Cleanup",
-        "hours": 68.5
+        "hours": 70.5
       },
       {
         "label": "Shop Meetings",
-        "hours": 56.5
+        "hours": 58.5
       },
       {
         "label": "Personal Meetings",
@@ -725,7 +733,7 @@
       },
       {
         "label": "Errands",
-        "hours": 1.0
+        "hours": 1.5
       }
     ]
   },
@@ -733,7 +741,7 @@
     {
       "project": "Warke 61 Eldorado",
       "total_hours": 32.5,
-      "pct_of_total": 3.4,
+      "pct_of_total": 3.3,
       "tasks": [
         {
           "task": "Install PRND assembly",
@@ -760,7 +768,7 @@
     {
       "project": "Barton 59 Impala",
       "total_hours": 16.2,
-      "pct_of_total": 1.7,
+      "pct_of_total": 1.6,
       "tasks": [
         {
           "task": "Replace Steering box ",
@@ -775,7 +783,7 @@
     {
       "project": "Miner 95 911",
       "total_hours": 14.0,
-      "pct_of_total": 1.5,
+      "pct_of_total": 1.4,
       "tasks": [
         {
           "task": "Address drivetrain issue",
@@ -842,10 +850,10 @@
     "min_hours": 1.0
   },
   "totals": {
-    "billable_hours": 726.5,
-    "non_billable_hours": 237.0,
+    "billable_hours": 755.0,
+    "non_billable_hours": 241.5,
     "pto_hours": 11.0,
-    "total_hours": 963.5
+    "total_hours": 996.5
   },
-  "generated_at": "2026-12-24T05:31:57Z"
+  "generated_at": "2026-12-24T05:46:37Z"
 }
