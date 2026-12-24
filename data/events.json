@@ -43,12 +43,12 @@
               "all_day": true
             },
             {
-              "summary": "Marshall C Out",
+              "summary": "Billy A Out",
               "type": "pto",
               "all_day": true
             },
             {
-              "summary": "Billy A Out",
+              "summary": "Marshall C Out",
               "type": "pto",
               "all_day": true
             }
@@ -61,11 +61,6 @@
           "is_weekend": false,
           "events": [
             {
-              "summary": "Dave W Out",
-              "type": "pto",
-              "all_day": true
-            },
-            {
               "summary": "Devin D Out",
               "type": "pto",
               "all_day": true
@@ -76,12 +71,17 @@
               "all_day": true
             },
             {
-              "summary": "Ryan L Out",
+              "summary": "Dave W Out",
               "type": "pto",
               "all_day": true
             },
             {
               "summary": "Billy A Out",
+              "type": "pto",
+              "all_day": true
+            },
+            {
+              "summary": "Ryan L Out",
               "type": "pto",
               "all_day": true
             }
@@ -337,5 +337,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-24T17:46:35Z"
+  "generated_at": "2026-12-24T18:03:02Z"
 }
