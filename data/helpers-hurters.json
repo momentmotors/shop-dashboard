@@ -386,11 +386,11 @@
           "hours": 1.0
         },
         {
-          "task": "Build hoses",
+          "task": "Build Radiator Assembly",
           "hours": 1.0
         },
         {
-          "task": "Build Radiator Assembly",
+          "task": "Build hoses",
           "hours": 1.0
         },
         {
@@ -807,5 +807,5 @@
     "pto_hours": 19.0,
     "total_hours": 1024.5
   },
-  "generated_at": "2026-12-25T23:46:15Z"
+  "generated_at": "2026-12-26T00:05:21Z"
 }
