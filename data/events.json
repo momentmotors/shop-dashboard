@@ -1,130 +1,14 @@
 {
   "weeks": [
     {
-      "week_start": "2026-12-21",
-      "week_label": "Week of Dec 21",
-      "is_current_week": true,
-      "days": [
-        {
-          "date": "2026-12-21",
-          "day_name": "Monday",
-          "is_today": false,
-          "is_weekend": false,
-          "events": [
-            {
-              "summary": "Billy A Out",
-              "type": "pto",
-              "all_day": true
-            }
-          ]
-        },
-        {
-          "date": "2026-12-22",
-          "day_name": "Tuesday",
-          "is_today": false,
-          "is_weekend": false,
-          "events": [
-            {
-              "summary": "Billy A Out",
-              "type": "pto",
-              "all_day": true
-            }
-          ]
-        },
-        {
-          "date": "2026-12-23",
-          "day_name": "Wednesday",
-          "is_today": false,
-          "is_weekend": false,
-          "events": [
-            {
-              "summary": "Billy A Out",
-              "type": "pto",
-              "all_day": true
-            },
-            {
-              "summary": "Marshall C Out",
-              "type": "pto",
-              "all_day": true
-            },
-            {
-              "summary": "Dave W Out",
-              "type": "pto",
-              "all_day": true
-            }
-          ]
-        },
-        {
-          "date": "2026-12-24",
-          "day_name": "Thursday",
-          "is_today": false,
-          "is_weekend": false,
-          "events": [
-            {
-              "summary": "Ryan L Out",
-              "type": "pto",
-              "all_day": true
-            },
-            {
-              "summary": "Devin D Out",
-              "type": "pto",
-              "all_day": true
-            },
-            {
-              "summary": "Billy A Out",
-              "type": "pto",
-              "all_day": true
-            },
-            {
-              "summary": "Dave W Out",
-              "type": "pto",
-              "all_day": true
-            },
-            {
-              "summary": "Noah S Out",
-              "type": "pto",
-              "all_day": true
-            }
-          ]
-        },
-        {
-          "date": "2026-12-25",
-          "day_name": "Friday",
-          "is_today": false,
-          "is_weekend": false,
-          "events": [
-            {
-              "summary": "Moment Holiday (Christmas)",
-              "type": "shop",
-              "all_day": true
-            }
-          ]
-        },
-        {
-          "date": "2026-12-26",
-          "day_name": "Saturday",
-          "is_today": false,
-          "is_weekend": true,
-          "events": []
-        },
-        {
-          "date": "2026-12-27",
-          "day_name": "Sunday",
-          "is_today": true,
-          "is_weekend": true,
-          "events": []
-        }
-      ]
-    },
-    {
       "week_start": "2026-12-28",
       "week_label": "Week of Dec 28",
-      "is_current_week": false,
+      "is_current_week": true,
       "days": [
         {
           "date": "2026-12-28",
           "day_name": "Monday",
-          "is_today": false,
+          "is_today": true,
           "is_weekend": false,
           "events": []
         },
@@ -335,7 +219,69 @@
           "events": []
         }
       ]
+    },
+    {
+      "week_start": "2027-01-18",
+      "week_label": "Week of Jan 18",
+      "is_current_week": false,
+      "days": [
+        {
+          "date": "2027-01-18",
+          "day_name": "Monday",
+          "is_today": false,
+          "is_weekend": false,
+          "events": []
+        },
+        {
+          "date": "2027-01-19",
+          "day_name": "Tuesday",
+          "is_today": false,
+          "is_weekend": false,
+          "events": []
+        },
+        {
+          "date": "2027-01-20",
+          "day_name": "Wednesday",
+          "is_today": false,
+          "is_weekend": false,
+          "events": []
+        },
+        {
+          "date": "2027-01-21",
+          "day_name": "Thursday",
+          "is_today": false,
+          "is_weekend": false,
+          "events": []
+        },
+        {
+          "date": "2027-01-22",
+          "day_name": "Friday",
+          "is_today": false,
+          "is_weekend": false,
+          "events": [
+            {
+              "summary": "Jordan J in late",
+              "type": "pto",
+              "all_day": true
+            }
+          ]
+        },
+        {
+          "date": "2027-01-23",
+          "day_name": "Saturday",
+          "is_today": false,
+          "is_weekend": true,
+          "events": []
+        },
+        {
+          "date": "2027-01-24",
+          "day_name": "Sunday",
+          "is_today": false,
+          "is_weekend": true,
+          "events": []
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-27T23:46:29Z"
+  "generated_at": "2026-12-28T00:05:21Z"
 }
