@@ -734,12 +734,12 @@
     },
     {
       "project": "Miner 95 911",
-      "total_hours": 14.0,
-      "pct_of_total": 1.4,
+      "total_hours": 16.0,
+      "pct_of_total": 1.6,
       "tasks": [
         {
           "task": "Address drivetrain issue",
-          "hours": 11.0
+          "hours": 13.0
         },
         {
           "task": "Address clock issue",
@@ -764,12 +764,12 @@
     },
     {
       "project": "Coogan 69 280SL",
-      "total_hours": 6.8,
+      "total_hours": 7.2,
       "pct_of_total": 0.7,
       "tasks": [
         {
           "task": "Troubleshoot 12V battery issue",
-          "hours": 6.8
+          "hours": 7.2
         }
       ]
     },
@@ -802,10 +802,10 @@
     "min_hours": 1.0
   },
   "totals": {
-    "billable_hours": 779.0,
-    "non_billable_hours": 245.5,
+    "billable_hours": 776.5,
+    "non_billable_hours": 248.0,
     "pto_hours": 19.0,
     "total_hours": 1024.5
   },
-  "generated_at": "2026-12-28T22:47:51Z"
+  "generated_at": "2026-12-28T23:02:12Z"
 }
