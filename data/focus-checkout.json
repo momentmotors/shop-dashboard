@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:31:44.966362Z",
+  "updated_at": "2026-12-29T22:46:54.141529Z",
   "team_id": "9011243300",
   "projects": [
     {
@@ -320,7 +320,7 @@
         "matched_lists": [
           "Lee 68 Mustang"
         ],
-        "open_tasks": 6
+        "open_tasks": 7
       },
       "assignees": [
         {
@@ -332,6 +332,13 @@
               "status": "Open",
               "list": "Lee 68 Mustang",
               "url": "https://app.clickup.com/t/868mtfp8t"
+            },
+            {
+              "id": "868kar0ru",
+              "name": "Address NVH issue",
+              "status": "Open",
+              "list": "Lee 68 Mustang",
+              "url": "https://app.clickup.com/t/868kar0ru"
             },
             {
               "id": "868kvft7k",
@@ -654,5 +661,5 @@
       "assignees": []
     }
   ],
-  "generated_at": "2026-12-29T22:31:21Z"
+  "generated_at": "2026-12-29T22:46:33Z"
 }
