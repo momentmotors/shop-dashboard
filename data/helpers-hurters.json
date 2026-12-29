@@ -101,8 +101,8 @@
     },
     {
       "project": "Jaffe 86 190E",
-      "total_hours": 97.0,
-      "pct_of_total": 8.7,
+      "total_hours": 102.5,
+      "pct_of_total": 9.2,
       "tasks": [
         {
           "task": "Manufacture Product - VC Harness",
@@ -110,7 +110,7 @@
         },
         {
           "task": "Start up vehicle",
-          "hours": 9.0
+          "hours": 14.0
         },
         {
           "task": "Install VC Harness",
@@ -137,11 +137,11 @@
           "hours": 2.5
         },
         {
-          "task": "Engineer Support - Knuckle Steering Arms",
+          "task": "Bleed and test cooling system",
           "hours": 2.0
         },
         {
-          "task": "Bleed and test cooling system",
+          "task": "Engineer Support - Knuckle Steering Arms",
           "hours": 2.0
         },
         {
@@ -159,13 +159,17 @@
         {
           "task": "Wire HVAC sub",
           "hours": 0.5
+        },
+        {
+          "task": "Reinstall interior",
+          "hours": 0.5
         }
       ]
     },
     {
       "project": "ICON Philbrick 41838",
       "total_hours": 92.8,
-      "pct_of_total": 8.4,
+      "pct_of_total": 8.3,
       "tasks": [
         {
           "task": "Test Product - VC Harness",
@@ -196,11 +200,11 @@
           "hours": 5.2
         },
         {
-          "task": "Manufacture Product - Battery Box 1",
+          "task": "Manufacture Product - Battery Box 3",
           "hours": 3.5
         },
         {
-          "task": "Manufacture Product - Battery Box 3",
+          "task": "Manufacture Product - Battery Box 1",
           "hours": 3.5
         },
         {
@@ -208,11 +212,11 @@
           "hours": 3.0
         },
         {
-          "task": "Build Power Steering Pump Assembly",
+          "task": "Build Power Brake Assembly",
           "hours": 3.0
         },
         {
-          "task": "Build Power Brake Assembly",
+          "task": "Build Power Steering Pump Assembly",
           "hours": 3.0
         },
         {
@@ -220,11 +224,11 @@
           "hours": 2.5
         },
         {
-          "task": "Build and install brake lines",
+          "task": "Manufacture Core - PRND Assembly",
           "hours": 2.0
         },
         {
-          "task": "Manufacture Core - PRND Assembly",
+          "task": "Build and install brake lines",
           "hours": 2.0
         },
         {
@@ -343,11 +347,11 @@
           "hours": 1.2
         },
         {
-          "task": "Manufacture Product - Batt Box 1",
+          "task": "Manufacture Product - Batt Box 2",
           "hours": 0.8
         },
         {
-          "task": "Manufacture Product - Batt Box 2",
+          "task": "Manufacture Product - Batt Box 1",
           "hours": 0.8
         },
         {
@@ -359,7 +363,7 @@
     {
       "project": "Thacker 46 Woody",
       "total_hours": 82.0,
-      "pct_of_total": 7.4,
+      "pct_of_total": 7.3,
       "tasks": [
         {
           "task": "Terminate all cooling lines",
@@ -631,7 +635,7 @@
     {
       "project": "Nolan 70 Challenger",
       "total_hours": 37.2,
-      "pct_of_total": 3.4,
+      "pct_of_total": 3.3,
       "tasks": [
         {
           "task": "Troubleshoot steering issue",
@@ -736,20 +740,20 @@
     }
   ],
   "shop_work": {
-    "total_hours": 167.5,
+    "total_hours": 169.0,
     "pct_of_total": 15.1,
-    "avg_per_person_per_day": 1.0,
-    "flagged": false,
+    "avg_per_person_per_day": 1.01,
+    "flagged": true,
     "tech_count": 8,
     "working_days": 21,
     "breakdown": [
       {
         "label": "EOD Time Entry/Cleanup",
-        "hours": 76.5
+        "hours": 77.5
       },
       {
         "label": "Shop Meetings",
-        "hours": 65.0
+        "hours": 65.5
       },
       {
         "label": "Personal Meetings",
@@ -845,7 +849,7 @@
     {
       "project": "Coogan 69 280SL",
       "total_hours": 7.2,
-      "pct_of_total": 0.7,
+      "pct_of_total": 0.6,
       "tasks": [
         {
           "task": "Troubleshoot 12V battery issue",
@@ -882,10 +886,10 @@
     "min_hours": 1.0
   },
   "totals": {
-    "billable_hours": 850.8,
-    "non_billable_hours": 258.0,
+    "billable_hours": 857.5,
+    "non_billable_hours": 259.5,
     "pto_hours": 19.0,
-    "total_hours": 1108.8
+    "total_hours": 1117.0
   },
-  "generated_at": "2026-12-29T20:46:49Z"
+  "generated_at": "2026-12-29T21:02:12Z"
 }
