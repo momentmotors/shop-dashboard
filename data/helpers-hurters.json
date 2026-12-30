@@ -1,9 +1,76 @@
 {
   "helpers": [
     {
+      "project": "Jaffe 86 190E",
+      "total_hours": 110.5,
+      "pct_of_total": 9.7,
+      "tasks": [
+        {
+          "task": "Manufacture Product - VC Harness",
+          "hours": 54.8
+        },
+        {
+          "task": "Start up vehicle",
+          "hours": 22.0
+        },
+        {
+          "task": "Install VC Harness",
+          "hours": 6.0
+        },
+        {
+          "task": "Install front brake assembly",
+          "hours": 5.5
+        },
+        {
+          "task": "Install rear brake assembly",
+          "hours": 4.5
+        },
+        {
+          "task": "Build and install brake lines",
+          "hours": 4.0
+        },
+        {
+          "task": "Mount dryer",
+          "hours": 2.5
+        },
+        {
+          "task": "Modify sway bar mounts",
+          "hours": 2.5
+        },
+        {
+          "task": "Engineer Support - Knuckle Steering Arms",
+          "hours": 2.0
+        },
+        {
+          "task": "Bleed and test cooling system",
+          "hours": 2.0
+        },
+        {
+          "task": "Install washer reservoir",
+          "hours": 1.5
+        },
+        {
+          "task": "Bleed and test steering system",
+          "hours": 1.5
+        },
+        {
+          "task": "Bleed and test brakes",
+          "hours": 0.8
+        },
+        {
+          "task": "Wire HVAC sub",
+          "hours": 0.5
+        },
+        {
+          "task": "Reinstall interior",
+          "hours": 0.5
+        }
+      ]
+    },
+    {
       "project": "Hopkins 65 Silver Cloud",
       "total_hours": 104.8,
-      "pct_of_total": 9.4,
+      "pct_of_total": 9.2,
       "tasks": [
         {
           "task": "Build and install PS lines",
@@ -100,76 +167,9 @@
       ]
     },
     {
-      "project": "Jaffe 86 190E",
-      "total_hours": 102.5,
-      "pct_of_total": 9.2,
-      "tasks": [
-        {
-          "task": "Manufacture Product - VC Harness",
-          "hours": 54.8
-        },
-        {
-          "task": "Start up vehicle",
-          "hours": 14.0
-        },
-        {
-          "task": "Install VC Harness",
-          "hours": 6.0
-        },
-        {
-          "task": "Install front brake assembly",
-          "hours": 5.5
-        },
-        {
-          "task": "Install rear brake assembly",
-          "hours": 4.5
-        },
-        {
-          "task": "Build and install brake lines",
-          "hours": 4.0
-        },
-        {
-          "task": "Mount dryer",
-          "hours": 2.5
-        },
-        {
-          "task": "Modify sway bar mounts",
-          "hours": 2.5
-        },
-        {
-          "task": "Bleed and test cooling system",
-          "hours": 2.0
-        },
-        {
-          "task": "Engineer Support - Knuckle Steering Arms",
-          "hours": 2.0
-        },
-        {
-          "task": "Install washer reservoir",
-          "hours": 1.5
-        },
-        {
-          "task": "Bleed and test steering system",
-          "hours": 1.5
-        },
-        {
-          "task": "Bleed and test brakes",
-          "hours": 0.8
-        },
-        {
-          "task": "Wire HVAC sub",
-          "hours": 0.5
-        },
-        {
-          "task": "Reinstall interior",
-          "hours": 0.5
-        }
-      ]
-    },
-    {
       "project": "ICON Philbrick 41838",
       "total_hours": 92.8,
-      "pct_of_total": 8.3,
+      "pct_of_total": 8.1,
       "tasks": [
         {
           "task": "Test Product - VC Harness",
@@ -260,11 +260,11 @@
           "hours": 1.0
         },
         {
-          "task": "Build hoses",
+          "task": "Build Radiator Assembly",
           "hours": 1.0
         },
         {
-          "task": "Build Radiator Assembly",
+          "task": "Build hoses",
           "hours": 1.0
         },
         {
@@ -280,7 +280,7 @@
     {
       "project": "Krafcik 02 Caterham",
       "total_hours": 87.8,
-      "pct_of_total": 7.9,
+      "pct_of_total": 7.7,
       "tasks": [
         {
           "task": "Terminate all HV cables",
@@ -363,7 +363,7 @@
     {
       "project": "Thacker 46 Woody",
       "total_hours": 82.0,
-      "pct_of_total": 7.3,
+      "pct_of_total": 7.2,
       "tasks": [
         {
           "task": "Terminate all cooling lines",
@@ -442,7 +442,7 @@
     {
       "project": "Warke 61 Eldorado",
       "total_hours": 80.0,
-      "pct_of_total": 7.2,
+      "pct_of_total": 7.0,
       "tasks": [
         {
           "task": "Install coilovers",
@@ -540,8 +540,8 @@
     },
     {
       "project": "Richardson 72 240Z",
-      "total_hours": 52.2,
-      "pct_of_total": 4.7,
+      "total_hours": 55.8,
+      "pct_of_total": 4.9,
       "tasks": [
         {
           "task": "Run main HV cables",
@@ -553,6 +553,10 @@
         },
         {
           "task": "Install rear box",
+          "hours": 5.0
+        },
+        {
+          "task": "Install brake lines",
           "hours": 5.0
         },
         {
@@ -588,10 +592,6 @@
           "hours": 1.5
         },
         {
-          "task": "Install brake lines",
-          "hours": 1.5
-        },
-        {
           "task": "Manufacture Core - Component Mounting Plates",
           "hours": 0.5
         }
@@ -600,7 +600,7 @@
     {
       "project": "LB 82 911",
       "total_hours": 49.0,
-      "pct_of_total": 4.4,
+      "pct_of_total": 4.3,
       "tasks": [
         {
           "task": "Reinstall interior",
@@ -629,6 +629,69 @@
         {
           "task": "Install rear battery lid",
           "hours": 1.2
+        }
+      ]
+    },
+    {
+      "project": "Bently 65 356",
+      "total_hours": 38.0,
+      "pct_of_total": 3.3,
+      "tasks": [
+        {
+          "task": "Run main HV cables",
+          "hours": 6.2
+        },
+        {
+          "task": "Install charge port assembly",
+          "hours": 4.8
+        },
+        {
+          "task": "Terminate charge port wiring",
+          "hours": 4.0
+        },
+        {
+          "task": "Terminate all main 12V power cables",
+          "hours": 3.5
+        },
+        {
+          "task": "Engineer Core - Front Batt Pack Mounts",
+          "hours": 3.0
+        },
+        {
+          "task": "Manufacture Product - Contactor Box",
+          "hours": 3.0
+        },
+        {
+          "task": "Install front box",
+          "hours": 3.0
+        },
+        {
+          "task": "Engineer Core - Rear Batt Pack Mounts",
+          "hours": 2.2
+        },
+        {
+          "task": "Terminate all HV cables",
+          "hours": 2.2
+        },
+        {
+          "task": "Intall motor assembly",
+          "hours": 2.0
+        },
+        {
+          "task": "Terminate all cooling lines",
+          "hours": 1.0
+        },
+        {
+          "task": "Install throttle",
+          "hours": 1.0
+        },
+        {
+          "task": "Install heater box & ducting",
+          "hours": 1.0
+        },
+        {
+          "task": "Manufacture Core - Battery Pack Lids",
+          "hours": 1.0
         }
       ]
     },
@@ -686,78 +749,27 @@
           "hours": 0.5
         }
       ]
-    },
-    {
-      "project": "Bently 65 356",
-      "total_hours": 31.0,
-      "pct_of_total": 2.8,
-      "tasks": [
-        {
-          "task": "Run main HV cables",
-          "hours": 6.2
-        },
-        {
-          "task": "Install charge port assembly",
-          "hours": 4.8
-        },
-        {
-          "task": "Terminate charge port wiring",
-          "hours": 4.0
-        },
-        {
-          "task": "Engineer Core - Front Batt Pack Mounts",
-          "hours": 3.0
-        },
-        {
-          "task": "Manufacture Product - Contactor Box",
-          "hours": 3.0
-        },
-        {
-          "task": "Engineer Core - Rear Batt Pack Mounts",
-          "hours": 2.2
-        },
-        {
-          "task": "Terminate all HV cables",
-          "hours": 2.2
-        },
-        {
-          "task": "Intall motor assembly",
-          "hours": 2.0
-        },
-        {
-          "task": "Terminate all main 12V power cables",
-          "hours": 2.0
-        },
-        {
-          "task": "Install throttle",
-          "hours": 1.0
-        },
-        {
-          "task": "Terminate all cooling lines",
-          "hours": 0.5
-        }
-      ]
     }
   ],
   "shop_work": {
-    "total_hours": 169.0,
-    "pct_of_total": 15.1,
-    "avg_per_person_per_day": 0.96,
+    "total_hours": 176.0,
+    "pct_of_total": 15.4,
+    "avg_per_person_per_day": 1.0,
     "flagged": false,
     "tech_count": 8,
     "working_days": 22,
     "breakdown": [
       {
         "label": "EOD Time Entry/Cleanup",
-        "hours": 77.5
+        "hours": 81.8
       },
       {
         "label": "Shop Meetings",
-        "hours": 65.5
+        "hours": 67.0
       },
       {
         "label": "Personal Meetings",
-        "hours": 15.0
+        "hours": 16.2
       },
       {
         "label": "Organization",
@@ -777,7 +789,7 @@
     {
       "project": "Warke 61 Eldorado",
       "total_hours": 32.5,
-      "pct_of_total": 2.9,
+      "pct_of_total": 2.8,
       "tasks": [
         {
           "task": "Install PRND assembly",
@@ -804,7 +816,7 @@
     {
       "project": "Barton 59 Impala",
       "total_hours": 16.2,
-      "pct_of_total": 1.5,
+      "pct_of_total": 1.4,
       "tasks": [
         {
           "task": "Replace Steering box ",
@@ -834,7 +846,7 @@
     {
       "project": "Kelly 63 Corvette",
       "total_hours": 13.0,
-      "pct_of_total": 1.2,
+      "pct_of_total": 1.1,
       "tasks": [
         {
           "task": "Update CAN Logger",
@@ -886,10 +898,10 @@
     "min_hours": 1.0
   },
   "totals": {
-    "billable_hours": 857.5,
-    "non_billable_hours": 259.5,
+    "billable_hours": 876.0,
+    "non_billable_hours": 266.5,
     "pto_hours": 19.0,
-    "total_hours": 1117.0
+    "total_hours": 1142.5
   },
-  "generated_at": "2026-12-30T05:46:24Z"
+  "generated_at": "2026-12-30T06:03:41Z"
 }
