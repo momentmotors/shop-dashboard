@@ -15,14 +15,14 @@
         {
           "date": "2026-12-29",
           "day_name": "Tuesday",
-          "is_today": true,
+          "is_today": false,
           "is_weekend": false,
           "events": []
         },
         {
           "date": "2026-12-30",
           "day_name": "Wednesday",
-          "is_today": false,
+          "is_today": true,
           "is_weekend": false,
           "events": [
             {
@@ -283,5 +283,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-29T23:46:10Z"
+  "generated_at": "2026-12-30T00:05:18Z"
 }

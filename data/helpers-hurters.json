@@ -200,11 +200,11 @@
           "hours": 5.2
         },
         {
-          "task": "Manufacture Product - Battery Box 3",
+          "task": "Manufacture Product - Battery Box 1",
           "hours": 3.5
         },
         {
-          "task": "Manufacture Product - Battery Box 1",
+          "task": "Manufacture Product - Battery Box 3",
           "hours": 3.5
         },
         {
@@ -260,11 +260,11 @@
           "hours": 1.0
         },
         {
-          "task": "Build Radiator Assembly",
+          "task": "Build hoses",
           "hours": 1.0
         },
         {
-          "task": "Build hoses",
+          "task": "Build Radiator Assembly",
           "hours": 1.0
         },
         {
@@ -347,11 +347,11 @@
           "hours": 1.2
         },
         {
-          "task": "Manufacture Product - Batt Box 2",
+          "task": "Manufacture Product - Batt Box 1",
           "hours": 0.8
         },
         {
-          "task": "Manufacture Product - Batt Box 1",
+          "task": "Manufacture Product - Batt Box 2",
           "hours": 0.8
         },
         {
@@ -742,10 +742,10 @@
   "shop_work": {
     "total_hours": 169.0,
     "pct_of_total": 15.1,
-    "avg_per_person_per_day": 1.01,
-    "flagged": true,
+    "avg_per_person_per_day": 0.96,
+    "flagged": false,
     "tech_count": 8,
-    "working_days": 21,
+    "working_days": 22,
     "breakdown": [
       {
         "label": "EOD Time Entry/Cleanup",
@@ -891,5 +891,5 @@
     "pto_hours": 19.0,
     "total_hours": 1117.0
   },
-  "generated_at": "2026-12-29T23:46:10Z"
+  "generated_at": "2026-12-30T00:05:18Z"
 }
