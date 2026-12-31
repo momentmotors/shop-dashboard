@@ -377,113 +377,6 @@
       ]
     },
     {
-      "project": "Warke 61 Eldorado",
-      "total_hours": 85.2,
-      "pct_of_total": 7.1,
-      "tasks": [
-        {
-          "task": "Install coilovers",
-          "hours": 9.8
-        },
-        {
-          "task": "Install drive shaft",
-          "hours": 8.2
-        },
-        {
-          "task": "Start up vehicle",
-          "hours": 7.8
-        },
-        {
-          "task": "Bleed and test brakes",
-          "hours": 6.0
-        },
-        {
-          "task": "Install new rear end",
-          "hours": 5.8
-        },
-        {
-          "task": "Bleed and test system",
-          "hours": 5.5
-        },
-        {
-          "task": "Reassemble trunk",
-          "hours": 4.5
-        },
-        {
-          "task": "Balance DS",
-          "hours": 4.0
-        },
-        {
-          "task": "Install VC harness",
-          "hours": 3.8
-        },
-        {
-          "task": "Address brake leak",
-          "hours": 3.8
-        },
-        {
-          "task": "Install new steering sensor mount",
-          "hours": 3.5
-        },
-        {
-          "task": "Manufacture Product - VC Harness",
-          "hours": 3.2
-        },
-        {
-          "task": "Wire and install gauges",
-          "hours": 3.2
-        },
-        {
-          "task": "Set ride height",
-          "hours": 3.0
-        },
-        {
-          "task": "Troubleshoot steering clunk",
-          "hours": 2.5
-        },
-        {
-          "task": "Replace brake lines",
-          "hours": 2.0
-        },
-        {
-          "task": "Add VC harness mounting provisions",
-          "hours": 1.5
-        },
-        {
-          "task": "Adjust trunk latch",
-          "hours": 1.5
-        },
-        {
-          "task": "Calibrate HVAC",
-          "hours": 1.0
-        },
-        {
-          "task": "Checkout vehicle",
-          "hours": 1.0
-        },
-        {
-          "task": "Perform safety inspection",
-          "hours": 1.0
-        },
-        {
-          "task": "Adjust hood latch",
-          "hours": 1.0
-        },
-        {
-          "task": "Reinstall interior",
-          "hours": 0.8
-        },
-        {
-          "task": "Install rear sway bar",
-          "hours": 0.5
-        },
-        {
-          "task": "Charge and test system",
-          "hours": 0.5
-        }
-      ]
-    },
-    {
       "project": "Thacker 46 Woody",
       "total_hours": 82.0,
       "pct_of_total": 6.8,
@@ -559,6 +452,109 @@
         {
           "task": "Engineer Core - Power Brake Mounts",
           "hours": 0.2
+        }
+      ]
+    },
+    {
+      "project": "Warke 61 Eldorado",
+      "total_hours": 82.0,
+      "pct_of_total": 6.8,
+      "tasks": [
+        {
+          "task": "Install coilovers",
+          "hours": 9.8
+        },
+        {
+          "task": "Install drive shaft",
+          "hours": 8.2
+        },
+        {
+          "task": "Start up vehicle",
+          "hours": 7.8
+        },
+        {
+          "task": "Bleed and test brakes",
+          "hours": 6.0
+        },
+        {
+          "task": "Install new rear end",
+          "hours": 5.8
+        },
+        {
+          "task": "Bleed and test system",
+          "hours": 5.5
+        },
+        {
+          "task": "Reassemble trunk",
+          "hours": 4.5
+        },
+        {
+          "task": "Balance DS",
+          "hours": 4.0
+        },
+        {
+          "task": "Install VC harness",
+          "hours": 3.8
+        },
+        {
+          "task": "Address brake leak",
+          "hours": 3.8
+        },
+        {
+          "task": "Install new steering sensor mount",
+          "hours": 3.5
+        },
+        {
+          "task": "Wire and install gauges",
+          "hours": 3.2
+        },
+        {
+          "task": "Set ride height",
+          "hours": 3.0
+        },
+        {
+          "task": "Troubleshoot steering clunk",
+          "hours": 2.5
+        },
+        {
+          "task": "Replace brake lines",
+          "hours": 2.0
+        },
+        {
+          "task": "Add VC harness mounting provisions",
+          "hours": 1.5
+        },
+        {
+          "task": "Adjust trunk latch",
+          "hours": 1.5
+        },
+        {
+          "task": "Calibrate HVAC",
+          "hours": 1.0
+        },
+        {
+          "task": "Checkout vehicle",
+          "hours": 1.0
+        },
+        {
+          "task": "Perform safety inspection",
+          "hours": 1.0
+        },
+        {
+          "task": "Adjust hood latch",
+          "hours": 1.0
+        },
+        {
+          "task": "Reinstall interior",
+          "hours": 0.8
+        },
+        {
+          "task": "Install rear sway bar",
+          "hours": 0.5
+        },
+        {
+          "task": "Charge and test system",
+          "hours": 0.5
         }
       ]
     },
@@ -816,8 +812,8 @@
   "project_hurters": [
     {
       "project": "Warke 61 Eldorado",
-      "total_hours": 32.5,
-      "pct_of_total": 2.7,
+      "total_hours": 35.8,
+      "pct_of_total": 3.0,
       "tasks": [
         {
           "task": "Install PRND assembly",
@@ -826,6 +822,10 @@
         {
           "task": "Start up vehicle",
           "hours": 7.2
+        },
+        {
+          "task": "Manufacture Product - VC Harness",
+          "hours": 3.2
         },
         {
           "task": "Final install components",
@@ -926,10 +926,10 @@
     "min_hours": 1.0
   },
   "totals": {
-    "billable_hours": 921.0,
-    "non_billable_hours": 276.5,
+    "billable_hours": 917.8,
+    "non_billable_hours": 279.8,
     "pto_hours": 19.0,
     "total_hours": 1197.5
   },
-  "generated_at": "2026-12-31T15:46:26Z"
+  "generated_at": "2026-12-31T16:02:52Z"
 }
