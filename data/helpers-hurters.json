@@ -754,10 +754,10 @@
   "shop_work": {
     "total_hours": 176.0,
     "pct_of_total": 15.4,
-    "avg_per_person_per_day": 1.0,
+    "avg_per_person_per_day": 0.96,
     "flagged": false,
     "tech_count": 8,
-    "working_days": 22,
+    "working_days": 23,
     "breakdown": [
       {
         "label": "EOD Time Entry/Cleanup",
@@ -903,5 +903,5 @@
     "pto_hours": 19.0,
     "total_hours": 1142.5
   },
-  "generated_at": "2026-12-30T23:46:29Z"
+  "generated_at": "2026-12-31T00:05:27Z"
 }
