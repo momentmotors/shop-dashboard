@@ -35,7 +35,7 @@
         {
           "date": "2026-12-31",
           "day_name": "Thursday",
-          "is_today": true,
+          "is_today": false,
           "is_weekend": false,
           "events": [
             {
@@ -53,7 +53,7 @@
         {
           "date": "2027-01-01",
           "day_name": "Friday",
-          "is_today": false,
+          "is_today": true,
           "is_weekend": false,
           "events": [
             {
@@ -283,5 +283,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-31T23:46:29Z"
+  "generated_at": "2027-01-01T00:05:37Z"
 }
